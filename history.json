@@ -196,9 +196,9 @@
       "edition": "us-preopen",
       "level": "red",
       "note": "S&P futures +1.6%, Nasdaq +2.2% as AI stocks rebound; half-day session ends 18:00 UTC",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 1.62,
+      "hit": true
     },
     {
       "date": "2026-11-27",
@@ -206,9 +206,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "STOXX 600 +1% on chips and miners; Spain votes Sunday; euro-area inflation Tuesday",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 1.06,
+      "hit": true
     },
     {
       "date": "2026-11-27",
@@ -216,6 +216,36 @@
       "edition": "morning",
       "level": "orange",
       "note": "Kospi +1.9%, Nikkei +1.2% as chips rebound; Tokyo core inflation at a 16-month high",
+      "outcome": "scored",
+      "move": 2.11,
+      "hit": true
+    },
+    {
+      "date": "2026-11-30",
+      "region": "am",
+      "edition": "morning",
+      "level": "orange",
+      "note": "US futures firm after best week since April 2025; Huang faces Congress Tue and Thu",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-11-30",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Spain's right wins a majority; German inflation 13:00 UTC, euro-area CPI Tuesday",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-11-30",
+      "region": "as",
+      "edition": "morning",
+      "level": "red",
+      "note": "Kospi jumps ~4.7% on rescue-fund hopes, Nikkei +1.5%; Ueda signals a December BoJ hike",
       "outcome": null,
       "move": null,
       "hit": null
