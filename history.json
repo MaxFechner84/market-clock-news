@@ -223,9 +223,9 @@
     {
       "date": "2026-11-30",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "US futures firm after best week since April 2025; Huang faces Congress Tue and Thu",
+      "note": "US futures extend rebound; Huang faces Congress Tue and Thu; jobs report Friday",
       "outcome": null,
       "move": null,
       "hit": null
@@ -233,9 +233,9 @@
     {
       "date": "2026-11-30",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Spain's right wins a majority; German inflation 13:00 UTC, euro-area CPI Tuesday",
+      "note": "Euro-area flash inflation Tuesday 10:00 UTC; Spain's right wins; Hormuz tanker hit",
       "outcome": null,
       "move": null,
       "hit": null
