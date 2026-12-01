@@ -226,9 +226,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "US futures extend rebound; Huang faces Congress Tue and Thu; jobs report Friday",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 0.63,
+      "hit": true
     },
     {
       "date": "2026-11-30",
@@ -236,9 +236,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Euro-area flash inflation Tuesday 10:00 UTC; Spain's right wins; Hormuz tanker hit",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 0.06,
+      "hit": false
     },
     {
       "date": "2026-11-30",
@@ -246,6 +246,36 @@
       "edition": "morning",
       "level": "red",
       "note": "Kospi jumps ~4.7% on rescue-fund hopes, Nikkei +1.5%; Ueda signals a December BoJ hike",
+      "outcome": "scored",
+      "move": 1.62,
+      "hit": true
+    },
+    {
+      "date": "2026-12-01",
+      "region": "am",
+      "edition": "morning",
+      "level": "red",
+      "note": "Huang questioned by Congress today; ISM at 15:00 UTC; Marvell results tonight",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-01",
+      "region": "eu",
+      "edition": "morning",
+      "level": "red",
+      "note": "Euro-area flash inflation at 10:00 UTC (seen near 3.9%) sets the tone for a December ECB hike",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-01",
+      "region": "as",
+      "edition": "morning",
+      "level": "red",
+      "note": "US warning on China business risks hits Hong Kong; Kospi up on record exports",
       "outcome": null,
       "move": null,
       "hit": null
