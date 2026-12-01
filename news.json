@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T13:22:08Z",
-  "edition": "us-preopen",
+  "updatedAt": "2026-12-01T21:55:50Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "red",
@@ -315,6 +315,25 @@
           "why_ru": "Рост напряжённости между США и Китаем давит на акции Гонконга и Китая и на экспортёров региона.",
           "title_zh": "美国罕见发出警告：中国新规意味着在华营商环境“显著恶化”",
           "why_zh": "中美摩擦升温会拖累港股、A股及亚洲出口企业。"
+        },
+        {
+          "title": "Oil jumps more than 4% to near $95 after Iran says tankers hit mines near the Strait of Hormuz",
+          "title_fr": "Le pétrole bondit de plus de 4 %, près de 95 dollars, après que l'Iran a affirmé que des pétroliers avaient heurté des mines près d'Ormuz",
+          "title_es": "El petróleo sube más de un 4%, cerca de 95 dólares, después de que Irán dijera que varios petroleros chocaron con minas cerca de Ormuz",
+          "title_de": "Ölpreis springt um mehr als 4 % auf fast 95 Dollar – Iran meldet Tanker-Minentreffer nahe der Straße von Hormus",
+          "title_ru": "Нефть подорожала более чем на 4%, почти до $95, после заявления Ирана о подрыве танкеров на минах у Ормузского пролива",
+          "title_zh": "伊朗称多艘油轮在霍尔木兹海峡附近触雷，油价大涨逾4%至近95美元",
+          "source": "CNBC",
+          "date": "1 Dec",
+          "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
+          "level": "orange",
+          "why": "Asia imports most of its oil and is the first market to trade since the jump.",
+          "why_fr": "L'Asie importe l'essentiel de son pétrole et sera le premier marché à coter depuis ce bond.",
+          "why_es": "Asia importa la mayor parte de su petróleo y es el primer mercado en cotizar tras el salto.",
+          "why_de": "Asien importiert den Großteil seines Öls und ist der erste Markt, der nach dem Sprung handelt.",
+          "why_ru": "Азия импортирует бо́льшую часть нефти и первой начнёт торги после этого скачка.",
+          "why_zh": "亚洲大部分石油依赖进口，且是油价大涨后首个开盘的市场。",
+          "breaking": true
         },
         {
           "title": "South Korea's November exports double to a record $121.6 billion as AI chip sales surge",
