@@ -283,9 +283,9 @@
     {
       "date": "2026-12-02",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Fed hike bets firm as 10-yr yield tops 5%; Marvell slips; Salesforce results 22:00 UTC",
+      "note": "Chip stocks slide premarket; Fed hike bets keep 10-yr near 5%; Salesforce results tonight",
       "outcome": null,
       "move": null,
       "hit": null
@@ -293,9 +293,9 @@
     {
       "date": "2026-12-02",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Lagarde speaks 08:40 UTC with an ECB hike seen Dec 17; Inditex results; oil near $95",
+      "note": "Berkeley warning hits housebuilders; ECB hike priced for Dec 17; oil near $96",
       "outcome": null,
       "move": null,
       "hit": null
