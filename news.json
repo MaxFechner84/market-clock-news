@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-02T13:28:35Z",
-  "edition": "us-preopen",
+  "updatedAt": "2026-12-02T21:50:12Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "orange",
-      "note": "Chip stocks slide premarket; Fed hike bets keep 10-yr near 5%; Salesforce results tonight",
-      "note_fr": "Les valeurs des puces reculent avant l'ouverture ; les paris sur une hausse de la Fed maintiennent le 10 ans près de 5 % ; Salesforce ce soir",
-      "note_es": "Los chips caen antes de la apertura; las apuestas por una subida de la Fed mantienen el bono a 10 años cerca del 5%; Salesforce esta noche",
-      "note_de": "Chipwerte vorbörslich schwach; Wetten auf Fed-Zinserhöhung halten 10-jährige Rendite nahe 5 %; Salesforce heute Abend",
-      "note_ru": "Акции чипмейкеров падают до открытия; ставки на повышение ставки ФРС держат 10-летнюю доходность около 5%; Salesforce вечером",
-      "note_zh": "芯片股盘前下滑；美联储加息预期令10年期收益率维持在5%附近；Salesforce今晚发布业绩",
+      "note": "Salesforce sinks after hours on weak outlook; chip selloff and 5% yields weigh on tech",
+      "note_fr": "Salesforce chute après la clôture ; recul des puces et taux à 5 % pèsent sur la tech",
+      "note_es": "Salesforce cae tras el cierre; caída de chips y rentabilidad al 5 % lastran la tecnología",
+      "note_de": "Salesforce bricht nachbörslich ein; Chip-Ausverkauf und 5 % Rendite belasten Tech",
+      "note_ru": "Salesforce падает после закрытия; распродажа чипов и доходность 5% давят на техсектор",
+      "note_zh": "Salesforce盘后因指引疲弱下跌；芯片股抛售和5%的美债收益率拖累科技股",
       "pulse": "S&P 500 closed +0.8% · S&P 500 futures flat · Nasdaq 100 futures −0.6% · Dow futures +0.5% · VIX 19.3 · US 10-yr 5.05%",
       "events": [
         {
@@ -64,6 +64,25 @@
         }
       ],
       "stories": [
+        {
+          "title": "Salesforce falls about 10% after hours as its fourth-quarter forecast misses estimates",
+          "title_fr": "Salesforce chute d'environ 10 % après la clôture, sa prévision du quatrième trimestre déçoit",
+          "title_es": "Salesforce cae cerca de un 10 % tras el cierre al quedar su previsión del cuarto trimestre bajo lo esperado",
+          "title_de": "Salesforce fällt nachbörslich um rund 10 %, Prognose fürs vierte Quartal verfehlt die Erwartungen",
+          "title_ru": "Акции Salesforce падают примерно на 10% после закрытия: прогноз на четвёртый квартал ниже ожиданий",
+          "title_zh": "Salesforce第四季度业绩指引不及预期，盘后股价下跌约10%",
+          "source": "Yahoo Finance",
+          "date": "2 Dec",
+          "url": "https://finance.yahoo.com/markets/article/salesforce-stock-falls-sharply-after-q4-revenue-profit-guidance-miss-estimates-211629593.html",
+          "level": "orange",
+          "why": "A big software name; its weak outlook could weigh on tech shares at Thursday's open.",
+          "why_fr": "Un poids lourd du logiciel ; ses prévisions décevantes peuvent peser sur la tech à l'ouverture jeudi.",
+          "why_es": "Un gran nombre del software; su débil previsión podría lastrar a la tecnología en la apertura del jueves.",
+          "why_de": "Ein großer Softwarewert; der schwache Ausblick könnte Tech-Aktien zur Eröffnung am Donnerstag belasten.",
+          "why_ru": "Крупная софтверная компания; слабый прогноз может давить на техсектор при открытии в четверг.",
+          "why_zh": "大型软件公司业绩指引疲弱，可能在周四开盘时拖累科技股。",
+          "breaking": true
+        },
         {
           "title": "Chip stocks slide before the bell: Marvell −7%, Credo −10%, chip ETF −2.9%, Nvidia −1.7%",
           "source": "Reuters (Yahoo Finance)",
