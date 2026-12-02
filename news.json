@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-02T06:50:53Z",
-  "edition": "morning",
+  "updatedAt": "2026-12-02T11:50:34Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "orange",
-      "note": "Fed hike bets firm as 10-yr yield tops 5%; Marvell slips; Salesforce results 22:00 UTC",
-      "note_fr": "Paris sur une hausse de la Fed avec un 10 ans au-dessus de 5 % ; Marvell recule ; Salesforce à 22h00 UTC",
-      "note_es": "Crecen las apuestas por una subida de la Fed con el 10 años sobre el 5%; Marvell cae; Salesforce a las 22:00 UTC",
-      "note_de": "Fed-Zinserhöhung wahrscheinlicher, 10-J.-Rendite über 5 %; Marvell schwächer; Salesforce um 22:00 UTC",
-      "note_ru": "Ставки на повышение ставки ФРС растут, доходность 10-летних выше 5%; Marvell дешевеет; Salesforce в 22:00 UTC",
-      "note_zh": "10年期美债收益率破5%，美联储加息预期升温；Marvell走低；Salesforce于22:00 UTC发布业绩",
-      "pulse": "S&P 500 closed +0.8% (Tue) · Nasdaq +1.3% · S&P 500 futures −0.1% · Nasdaq futures −0.4% · US 10-yr 5.06%",
+      "note": "Nvidia slides after hearing; Nasdaq futures −1%; 10-yr above 5%; Salesforce 22:00 UTC",
+      "note_fr": "Nvidia recule après l'audition ; Nasdaq −1 % en futures ; 10 ans > 5 % ; Salesforce à 22h00 UTC",
+      "note_es": "Nvidia cae tras la audiencia; futuros Nasdaq −1%; bono a 10 años >5%; Salesforce 22:00 UTC",
+      "note_de": "Nvidia fällt nach Anhörung; Nasdaq-Futures −1 %; 10-J.-Rendite >5 %; Salesforce 22:00 UTC",
+      "note_ru": "Nvidia падает после слушаний; фьючерсы Nasdaq −1%; 10-летние >5%; Salesforce в 22:00 UTC",
+      "note_zh": "听证会后英伟达走低；纳指期货跌1%；10年期美债收益率超5%；Salesforce于UTC 22:00发财报",
+      "pulse": "S&P 500 futures −0.3% · Nasdaq 100 futures −1% · Dow futures +0.3% · Nvidia −2.5% premarket · US 10-yr 5.06%",
       "events": [
         {
           "time": "2026-12-02T13:15:00Z",
@@ -54,6 +54,25 @@
         }
       ],
       "stories": [
+        {
+          "title": "Nvidia slips about 2.5% before the open after lawmakers accuse Huang of 'willful blindness'; Nasdaq futures −1%",
+          "title_fr": "Nvidia recule d'environ 2,5 % avant l'ouverture après que des élus ont accusé Huang d'« aveuglement volontaire » ; contrats Nasdaq −1 %",
+          "title_es": "Nvidia cae alrededor de un 2,5% antes de la apertura tras acusar los legisladores a Huang de «ceguera voluntaria»; futuros del Nasdaq −1%",
+          "title_de": "Nvidia fällt vorbörslich um rund 2,5 %, nachdem Abgeordnete Huang „vorsätzliche Blindheit“ vorwerfen; Nasdaq-Futures −1 %",
+          "title_ru": "Nvidia дешевеет примерно на 2,5% до открытия после обвинений Хуанга в «умышленной слепоте»; фьючерсы Nasdaq −1%",
+          "title_zh": "议员指责黄仁勋“故意视而不见”，英伟达盘前下跌约2.5%；纳指期货跌1%",
+          "source": "Bloomberg",
+          "date": "2 Dec",
+          "url": "https://www.swissinfo.ch/eng/us-stocks-drop-as-nvidia-falls-after-huang-hearing:-markets-wrap/92471490",
+          "level": "orange",
+          "why": "Nvidia is one of the market's biggest stocks, so its fall drags tech indexes lower at the open.",
+          "why_fr": "Nvidia est l'une des plus grosses capitalisations : sa baisse entraîne les indices tech à l'ouverture.",
+          "why_es": "Nvidia es una de las mayores empresas de la Bolsa: su caída arrastra a los índices tecnológicos en la apertura.",
+          "why_de": "Nvidia ist einer der größten Börsenwerte – sein Minus zieht die Tech-Indizes zur Eröffnung nach unten.",
+          "why_ru": "Nvidia — одна из крупнейших компаний рынка, её падение тянет вниз техиндексы на открытии.",
+          "why_zh": "英伟达是市值最大的股票之一，其下跌会拖累科技股指数开盘走低。",
+          "breaking": true
+        },
         {
           "title": "US 10-year yield climbs back above 5% after strong job openings data, firming bets on a Fed hike next week",
           "source": "CNBC",
@@ -136,7 +155,7 @@
       "note_de": "Lagarde spricht um 08:40 UTC, EZB-Erhöhung am 17. Dez. erwartet; Inditex-Zahlen; Öl nahe 95 $",
       "note_ru": "Лагард выступает в 08:40 UTC, повышение ставки ЕЦБ ждут 17 дек.; отчёт Inditex; нефть около $95",
       "note_zh": "拉加德08:40 UTC讲话，预计欧洲央行12月17日加息；Inditex发布业绩；油价逼近95美元",
-      "pulse": "STOXX 600 closed +0.8% (Tue) · DAX +0.7% · Euro Stoxx 50 futures flat · FTSE futures −0.2% · Brent $94.9",
+      "pulse": "STOXX 600 +0.2% · Brent $96.1 (+1.4%) · Berkeley about −30%",
       "events": [
         {
           "time": "2026-12-02T06:30:00Z",
@@ -190,6 +209,25 @@
         }
       ],
       "stories": [
+        {
+          "title": "Berkeley shares sink about 30% after a profit warning, dragging UK housebuilders lower",
+          "title_fr": "Berkeley chute d'environ 30 % après un avertissement sur résultats et entraîne les promoteurs britanniques",
+          "title_es": "Berkeley se hunde alrededor de un 30% tras una alerta de beneficios y arrastra a las promotoras británicas",
+          "title_de": "Berkeley-Aktie bricht nach Gewinnwarnung um rund 30 % ein und zieht britische Hausbauer mit nach unten",
+          "title_ru": "Акции Berkeley рухнули примерно на 30% после предупреждения о прибыли и потянули вниз британских застройщиков",
+          "title_zh": "Berkeley发布盈利预警后股价暴跌约30%，拖累英国房屋建筑商股",
+          "source": "Reuters (Yahoo Finance)",
+          "date": "2 Dec",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-muted-rally-fed-081502831.html",
+          "level": "orange",
+          "why": "A big profit cut points to a weak UK housing market and hits the whole housebuilding sector.",
+          "why_fr": "Une forte baisse des profits signale un marché immobilier britannique faible et pèse sur tout le secteur.",
+          "why_es": "Un fuerte recorte de beneficios apunta a un mercado inmobiliario británico débil y castiga a todo el sector.",
+          "why_de": "Ein kräftiger Gewinnrückgang deutet auf einen schwachen britischen Immobilienmarkt hin und trifft die ganze Branche.",
+          "why_ru": "Сильное снижение прибыли указывает на слабый рынок жилья Британии и бьёт по всему сектору.",
+          "why_zh": "利润大幅下调表明英国房地产市场疲软，拖累整个房屋建筑板块。",
+          "breaking": true
+        },
         {
           "title": "Euro-zone inflation eases to 3.7%, but the ECB still looks set to raise rates on December 17",
           "source": "Reuters (via Euronext)",
