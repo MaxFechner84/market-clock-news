@@ -256,9 +256,9 @@
       "edition": "us-preopen",
       "level": "red",
       "note": "Huang faces House panels today as Trump eyes Nvidia stake; ISM 15:00 UTC; Marvell tonight",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 0.84,
+      "hit": false
     },
     {
       "date": "2026-12-01",
@@ -266,9 +266,9 @@
       "edition": "us-preopen",
       "level": "red",
       "note": "Inflation cooled to 3.7% (3.9% expected); ECB still seen hiking Dec 17; Lagarde speaks Wed",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 0.81,
+      "hit": false
     },
     {
       "date": "2026-12-01",
@@ -276,6 +276,36 @@
       "edition": "morning",
       "level": "red",
       "note": "US warning on China business risks hits Hong Kong; Kospi up on record exports",
+      "outcome": "scored",
+      "move": 0.02,
+      "hit": false
+    },
+    {
+      "date": "2026-12-02",
+      "region": "am",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Fed hike bets firm as 10-yr yield tops 5%; Marvell slips; Salesforce results 22:00 UTC",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-02",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Lagarde speaks 08:40 UTC with an ECB hike seen Dec 17; Inditex results; oil near $95",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-02",
+      "region": "as",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Chip rally lifts Nikkei and Kospi while Hong Kong falls; yen past 160 keeps Tokyo on alert",
       "outcome": null,
       "move": null,
       "hit": null
