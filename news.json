@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T13:34:00Z",
-  "edition": "us-preopen",
+  "updatedAt": "2026-12-03T15:49:52Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "red",
@@ -10,7 +10,7 @@
       "note_de": "Bitcoin-Absturz und Huangs Senatsanhörung (10 Uhr NY) drücken die Futures; Jobdaten am Freitag",
       "note_ru": "Обвал биткоина и слушания Хуанга в Сенате (10:00 NY) давят на фьючерсы; занятость в пятницу",
       "note_zh": "比特币暴跌及黄仁勋上午10点参议院听证拖累期货；周五公布非农",
-      "pulse": "S&P 500 closed −0.03% · S&P 500 futures −1.2% · Nasdaq 100 futures −1.3% (7:26 a.m. ET) · VIX 21.6 · US 10-yr 5.01% · Bitcoin −12%",
+      "pulse": "S&P 500 −0.7% · Nasdaq −0.6% · Dow −0.9% · VIX 20.2 · US 10-yr 5.05% · Nvidia −3.3% (after the open)",
       "events": [
         {
           "time": "2026-12-03T13:30:00Z",
@@ -99,6 +99,25 @@
           "why_ru": "Nvidia — крупнейшая акция S&P 500, поэтому слушания могут сдвинуть весь рынок.",
           "title_zh": "英伟达黄仁勋承认芯片被转运至中国，今天出席参议院公开听证",
           "why_zh": "英伟达是标普500中市值最大的股票，听证会今天可能牵动整个市场。"
+        },
+        {
+          "title": "US services activity speeds up: ISM index rises to 55.8 in November, above forecasts",
+          "title_fr": "L'activité des services américains accélère : l'indice ISM grimpe à 55,8 en novembre, au-dessus des attentes",
+          "title_es": "Se acelera la actividad de servicios en EE. UU.: el índice ISM sube a 55,8 en noviembre, por encima de lo previsto",
+          "title_de": "US-Dienstleister legen zu: ISM-Index steigt im November auf 55,8 und übertrifft die Prognosen",
+          "title_ru": "Сфера услуг США ускоряется: индекс ISM в ноябре вырос до 55,8, выше прогнозов",
+          "title_zh": "美国服务业加速扩张：11月ISM指数升至55.8，高于预期",
+          "source": "ISM (PR Newswire)",
+          "date": "3 Dec",
+          "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
+          "level": "orange",
+          "why": "A stronger economy supports a Fed hike next week, but cooler prices and weak hiring soften it.",
+          "why_fr": "Une économie plus solide plaide pour une hausse de la Fed, mais prix en repli et emploi faible tempèrent.",
+          "why_es": "Una economía más fuerte respalda una subida de la Fed, aunque precios más suaves y poco empleo la matizan.",
+          "why_de": "Stärkere Konjunktur stützt eine Fed-Zinserhöhung, doch nachlassende Preise und schwache Jobs bremsen.",
+          "why_ru": "Сильная экономика поддерживает повышение ставки ФРС, но замедление цен и слабый наём смягчают эффект.",
+          "why_zh": "经济走强支持美联储下周加息，但价格回落和就业疲软削弱了这一影响。",
+          "breaking": true
         },
         {
           "title": "Salesforce falls about 10% after forecasting fourth-quarter revenue below estimates",
