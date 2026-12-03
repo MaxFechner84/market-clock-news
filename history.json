@@ -286,9 +286,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Chip stocks slide premarket; Fed hike bets keep 10-yr near 5%; Salesforce results tonight",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -0.03,
+      "hit": false
     },
     {
       "date": "2026-12-02",
@@ -296,9 +296,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Berkeley warning hits housebuilders; ECB hike priced for Dec 17; oil near $96",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 1.09,
+      "hit": true
     },
     {
       "date": "2026-12-02",
@@ -306,6 +306,36 @@
       "edition": "morning",
       "level": "orange",
       "note": "Chip rally lifts Nikkei and Kospi while Hong Kong falls; yen past 160 keeps Tokyo on alert",
+      "outcome": "scored",
+      "move": -0.07,
+      "hit": false
+    },
+    {
+      "date": "2026-12-03",
+      "region": "am",
+      "edition": "morning",
+      "level": "red",
+      "note": "Huang faces the Senate as Nvidia probe widens; Salesforce sinks; jobs report Friday",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-03",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "ECB's Lane backs a December hike; services PMIs this morning; US jobs data Friday",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-03",
+      "region": "as",
+      "edition": "morning",
+      "level": "red",
+      "note": "Nikkei +1.6% and Kospi +3.1% on chips; Japan–US finance chiefs discuss the yen today",
       "outcome": null,
       "move": null,
       "hit": null
