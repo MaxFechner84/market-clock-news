@@ -313,9 +313,9 @@
     {
       "date": "2026-12-03",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "red",
-      "note": "Huang faces the Senate as Nvidia probe widens; Salesforce sinks; jobs report Friday",
+      "note": "Bitcoin rout and Huang's 10 a.m. Senate hearing hit futures; jobs report Friday",
       "outcome": null,
       "move": null,
       "hit": null
@@ -323,9 +323,9 @@
     {
       "date": "2026-12-03",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "ECB's Lane backs a December hike; services PMIs this morning; US jobs data Friday",
+      "note": "Bitcoin rout and weaker US futures cool risk appetite; US jobs data Friday",
       "outcome": null,
       "move": null,
       "hit": null
