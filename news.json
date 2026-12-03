@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T06:55:00Z",
-  "edition": "morning",
+  "updatedAt": "2026-12-03T12:05:00Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "red",
@@ -10,7 +10,7 @@
       "note_de": "Huang vor dem Senat, Nvidia-Untersuchung weitet sich aus; Salesforce bricht ein; Jobs am Freitag",
       "note_ru": "Хуанг в Сенате, расследование по Nvidia расширяется; Salesforce падает; занятость в пятницу",
       "note_zh": "英伟达调查扩大，黄仁勋出席参议院听证；Salesforce大跌；周五公布非农",
-      "pulse": "S&P 500 closed flat (SPY −0.03%) · Nasdaq −0.4% · S&P 500 futures +0.1% · Nasdaq 100 futures +0.6% · US 10-yr 5.08%",
+      "pulse": "S&P 500 futures −0.5% · Nasdaq 100 futures −0.4% · Dow futures −0.6% (5:31 a.m. ET) · Salesforce −10% premarket",
       "events": [
         {
           "time": "2026-12-03T13:30:00Z",
@@ -99,6 +99,25 @@
           "why_ru": "Провал крупной софтверной компании может потянуть вниз акции ПО и ИИ на открытии.",
           "title_zh": "Salesforce第四季度营收和利润指引不及预期，盘后大跌逾10%",
           "why_zh": "大型软件公司业绩指引不佳，可能在开盘时拖累软件和AI板块。"
+        },
+        {
+          "title": "Bitcoin hits a two-year low after Big Tech's quantum-encryption call; Coinbase −10%, Strategy −14% premarket",
+          "title_fr": "Le bitcoin au plus bas depuis deux ans après l'appel des géants de la tech sur le chiffrement post-quantique ; Coinbase −10 %, Strategy −14 % avant Bourse",
+          "title_es": "El bitcoin cae a mínimos de dos años tras el llamamiento de las grandes tecnológicas al cifrado poscuántico; Coinbase −10 %, Strategy −14 % antes de la apertura",
+          "title_de": "Bitcoin auf Zweijahrestief nach Big-Tech-Aufruf zu Post-Quanten-Verschlüsselung; Coinbase −10 %, Strategy −14 % vorbörslich",
+          "title_ru": "Биткоин упал до двухлетнего минимума после призыва крупных техкомпаний к постквантовому шифрованию; Coinbase −10%, Strategy −14% до открытия",
+          "title_zh": "大型科技公司呼吁加快采用后量子加密，比特币跌至两年低点；Coinbase盘前跌10%，Strategy跌14%",
+          "source": "Reuters (93.3 The Drive)",
+          "date": "3 Dec",
+          "url": "https://www.933thedrive.com/2026/12/03/wall-st-futures-fall-as-investors-await-huangs-senate-hearing/",
+          "level": "orange",
+          "why": "A sudden crypto sell-off hits a whole group of US stocks today, while cybersecurity shares jump.",
+          "why_fr": "Une chute soudaine des cryptos frappe tout un groupe de valeurs américaines aujourd'hui, tandis que la cybersécurité bondit.",
+          "why_es": "Un desplome repentino de las criptomonedas golpea hoy a todo un grupo de valores de EE. UU., mientras la ciberseguridad se dispara.",
+          "why_de": "Ein plötzlicher Krypto-Ausverkauf trifft heute eine ganze Gruppe von US-Aktien, Cybersicherheitswerte springen dagegen an.",
+          "why_ru": "Резкий обвал криптовалют сегодня бьёт по целой группе американских акций, а бумаги кибербезопасности взлетают.",
+          "why_zh": "加密货币突然遭抛售，今天拖累一整批美国股票，而网络安全股则大涨。",
+          "breaking": true
         },
         {
           "title": "Friday's jobs report seen at about 90,000 new jobs, with a Fed rate hike expected on Dec 9",
