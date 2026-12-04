@@ -316,9 +316,9 @@
       "edition": "us-preopen",
       "level": "red",
       "note": "Bitcoin rout and Huang's 10 a.m. Senate hearing hit futures; jobs report Friday",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 0.04,
+      "hit": false
     },
     {
       "date": "2026-12-03",
@@ -326,9 +326,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Bitcoin rout and weaker US futures cool risk appetite; US jobs data Friday",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 0.08,
+      "hit": false
     },
     {
       "date": "2026-12-03",
@@ -336,6 +336,36 @@
       "edition": "morning",
       "level": "red",
       "note": "Nikkei +1.6% and Kospi +3.1% on chips; Japan–US finance chiefs discuss the yen today",
+      "outcome": "scored",
+      "move": 0.53,
+      "hit": false
+    },
+    {
+      "date": "2026-12-04",
+      "region": "am",
+      "edition": "morning",
+      "level": "red",
+      "note": "OpenAI sales report sinks Nasdaq futures 2.6%; US jobs report at 13:30 UTC",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-04",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "AI doubts after OpenAI report point to a weak open; US jobs data this afternoon",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-04",
+      "region": "as",
+      "edition": "morning",
+      "level": "red",
+      "note": "AI doubts hit chips: Kospi down about 5%, Tokyo over 1.5%; SoftBank reverses sharply",
       "outcome": null,
       "move": null,
       "hit": null
