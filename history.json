@@ -343,9 +343,9 @@
     {
       "date": "2026-12-04",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "red",
-      "note": "OpenAI sales report sinks Nasdaq futures 2.6%; US jobs report at 13:30 UTC",
+      "note": "OpenAI sales report hits tech futures; US jobs report out at 13:30 UTC",
       "outcome": null,
       "move": null,
       "hit": null
@@ -353,9 +353,9 @@
     {
       "date": "2026-12-04",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "AI doubts after OpenAI report point to a weak open; US jobs data this afternoon",
+      "note": "AI doubts drag ASML and tech; US jobs data at 13:30 UTC may shift rate bets",
       "outcome": null,
       "move": null,
       "hit": null
