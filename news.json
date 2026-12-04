@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T06:46:34Z",
-  "edition": "morning",
+  "updatedAt": "2026-12-04T09:49:19Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "red",
@@ -116,7 +116,7 @@
       "note_de": "KI-Zweifel nach OpenAI-Bericht deuten auf schwachen Start; US-Jobdaten am Nachmittag",
       "note_ru": "Сомнения в ИИ после сообщения об OpenAI сулят слабое открытие; данные по занятости США днём",
       "note_zh": "OpenAI报道引发AI疑虑，预示低开；美国就业数据今天下午公布",
-      "pulse": "STOXX 600 closed +0.1% · Euro Stoxx 50 futures −0.5% · Brent $92.30 (−0.7%) · Gold −2.3%",
+      "pulse": "STOXX 600 −0.25% early · Tech −1.2% · Insurance −0.4% · Swiss Re −5.3%",
       "events": [
         {
           "time": "2026-12-04T09:30:00Z",
@@ -175,6 +175,25 @@
           "why_ru": "Ожидается умеренное снижение на открытии; горнодобывающие акции страдают от падения металлов.",
           "title_zh": "欧元区斯托克50期货下跌0.5%，黄金跌2.3%，白银跌5.4%",
           "why_zh": "预示开盘温和下跌，矿业股受金属价格下跌影响。"
+        },
+        {
+          "title": "Swiss Re falls 5.3% as its 2027 profit target of over $4.2bn misses forecasts despite a $1bn buyback",
+          "title_fr": "Swiss Re chute de 5,3 % : son objectif de bénéfice 2027 de plus de 4,2 Md$ déçoit, malgré un rachat d'actions de 1 Md$",
+          "title_es": "Swiss Re cae un 5,3% porque su objetivo de beneficio para 2027, de más de 4.200 M$, decepciona pese a una recompra de 1.000 M$",
+          "title_de": "Swiss Re fällt um 5,3%: Gewinnziel 2027 von über 4,2 Mrd. $ enttäuscht trotz Aktienrückkauf von 1 Mrd. $",
+          "title_ru": "Swiss Re дешевеет на 5,3%: прогноз прибыли на 2027 год свыше $4,2 млрд разочаровал, несмотря на выкуп акций на $1 млрд",
+          "title_zh": "瑞士再保险跌5.3%：2027年逾42亿美元的利润目标不及预期，尽管宣布10亿美元回购",
+          "source": "Reuters",
+          "date": "4 Dec",
+          "url": "https://www.investing.com/news/stock-market-news/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain-5066405",
+          "level": "orange",
+          "why": "A major reinsurer's weaker outlook is pulling European insurance shares down today.",
+          "why_fr": "Les perspectives décevantes d'un grand réassureur pèsent aujourd'hui sur les assureurs européens.",
+          "why_es": "Las peores perspectivas de una gran reaseguradora lastran hoy a las aseguradoras europeas.",
+          "why_de": "Der schwächere Ausblick eines großen Rückversicherers drückt heute Europas Versicherer.",
+          "why_ru": "Слабый прогноз крупного перестраховщика сегодня тянет вниз акции европейских страховщиков.",
+          "why_zh": "大型再保险公司前景偏弱，今天拖累欧洲保险股走低。",
+          "breaking": true
         },
         {
           "title": "STMicroelectronics agrees to buy Portugal's PICadvanced to boost optical chips for AI data centres",
