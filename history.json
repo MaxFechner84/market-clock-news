@@ -346,9 +346,9 @@
       "edition": "us-preopen",
       "level": "red",
       "note": "OpenAI sales report hits tech futures; US jobs report out at 13:30 UTC",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -1.5,
+      "hit": true
     },
     {
       "date": "2026-12-04",
@@ -356,9 +356,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "AI doubts drag ASML and tech; US jobs data at 13:30 UTC may shift rate bets",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 0.03,
+      "hit": false
     },
     {
       "date": "2026-12-04",
@@ -366,6 +366,36 @@
       "edition": "morning",
       "level": "red",
       "note": "AI doubts hit chips: Kospi down about 5%, Tokyo over 1.5%; SoftBank reverses sharply",
+      "outcome": "scored",
+      "move": -2.17,
+      "hit": true
+    },
+    {
+      "date": "2026-12-07",
+      "region": "am",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Nvidia's filing crisis weighs on futures; Fed rate decision Wednesday, US CPI Thursday",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-07",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Futures point lower on AI worries; BoE's Bailey and euro-area GDP this morning",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-07",
+      "region": "as",
+      "edition": "morning",
+      "level": "red",
+      "note": "Taiwan sinks 5% as Nvidia reviews shipments; Australia's rate decision on Tuesday",
       "outcome": null,
       "move": null,
       "hit": null
