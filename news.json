@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T13:35:42Z",
-  "edition": "us-preopen",
+  "updatedAt": "2026-12-07T15:49:16Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "red",
@@ -10,7 +10,7 @@
       "note_de": "Tesla fällt nach Aus der SpaceX-Fusion; Nvidia erneut schwächer; Fed am Mittwoch",
       "note_ru": "Tesla падает: слияния со SpaceX не будет; Nvidia снова снижается; решение ФРС в среду",
       "note_zh": "特斯拉与SpaceX合并谈判告吹，股价下挫；英伟达续跌；周三美联储决议",
-      "pulse": "S&P 500 closed −1.5% (Fri) · S&P 500 futures −0.2% · Nasdaq futures −0.8% (12:15 UTC) · VIX 22.3",
+      "pulse": "S&P 500 −0.7% · Nasdaq −1.2% · Dow −0.3% · VIX 22.4",
       "events": [
         {
           "time": "2026-12-07T16:00:00Z",
@@ -79,6 +79,25 @@
           "why_de": "Nvidia gibt bei KI-Aktien den Ton an; der Bericht muss noch diese Woche eingereicht werden.",
           "why_ru": "Nvidia задаёт тон всем ИИ-акциям; отчёт ещё предстоит подать на этой неделе.",
           "why_zh": "英伟达是AI股的风向标，延迟的季报本周仍须提交。"
+        },
+        {
+          "title": "Micron slides and the chip sell-off deepens after Bernstein downgrades it over weaker memory demand",
+          "title_fr": "Micron chute et les puces creusent leurs pertes : Bernstein dégrade le titre, craignant une demande de mémoires plus faible",
+          "title_es": "Micron se hunde y los chips amplían su caída: Bernstein rebaja el valor por temor a una menor demanda de memorias",
+          "title_de": "Micron rutscht ab, Chipwerte fallen weiter: Bernstein stuft die Aktie wegen schwächerer Speichernachfrage ab",
+          "title_ru": "Micron падает, распродажа чипмейкеров усиливается: Bernstein понизил рейтинг из-за слабеющего спроса на память",
+          "title_zh": "伯恩斯坦担忧存储芯片需求走弱，下调美光评级；美光下跌，芯片股抛售加剧",
+          "source": "Yahoo Finance",
+          "date": "7 Dec",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
+          "level": "orange",
+          "why": "Chip stocks weigh heavily on the Nasdaq, but this is one broker's view of one sector.",
+          "why_fr": "Les puces pèsent lourd dans le Nasdaq, mais c'est l'avis d'un seul courtier sur un secteur.",
+          "why_es": "Los chips pesan mucho en el Nasdaq, pero es la opinión de un solo bróker sobre un sector.",
+          "why_de": "Chipaktien haben im Nasdaq viel Gewicht, doch es ist nur das Urteil eines Hauses zu einer Branche.",
+          "why_ru": "Чипмейкеры много весят в Nasdaq, но это мнение одного брокера об одном секторе.",
+          "why_zh": "芯片股在纳斯达克权重很大，但这只是一家券商对单一板块的看法。",
+          "breaking": true
         },
         {
           "title": "Trump demands a 'giant' Fed rate cut, days before the central bank is expected to raise rates",
