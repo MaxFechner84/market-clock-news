@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T06:48:56Z",
-  "edition": "morning",
+  "updatedAt": "2026-12-07T09:50:01Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "orange",
@@ -88,7 +88,7 @@
       "note_de": "Futures im Minus wegen KI-Sorgen; BoE-Chef Bailey und Eurozonen-BIP am Vormittag",
       "note_ru": "Фьючерсы снижаются из-за опасений по ИИ; утром — речь Бейли и ВВП еврозоны",
       "note_zh": "AI忧虑拖累期货走低；今早关注英国央行行长贝利讲话及欧元区GDP",
-      "pulse": "STOXX 600 closed flat (Fri) · Euro Stoxx 50 futures −0.6% · DAX futures −0.7% · FTSE futures −0.3% · Brent $93",
+      "pulse": "STOXX 600 −0.2% · DAX −0.4% · CAC 40 and FTSE 100 flat (early trade) · Brent $93",
       "events": [
         {
           "time": "2026-12-07T07:00:00Z",
@@ -132,6 +132,25 @@
         }
       ],
       "stories": [
+        {
+          "title": "German factory orders unexpectedly drop 3.1% in October; economists had forecast a 1.0% rise",
+          "title_fr": "Allemagne : chute surprise de 3,1 % des commandes industrielles en octobre, contre +1,0 % attendu",
+          "title_es": "Los pedidos industriales alemanes caen por sorpresa un 3,1% en octubre; se esperaba un alza del 1,0%",
+          "title_de": "Deutsche Industrieaufträge sinken im Oktober überraschend um 3,1 %; erwartet war ein Plus von 1,0 %",
+          "title_ru": "Промышленные заказы в Германии в октябре неожиданно упали на 3,1% при прогнозе роста на 1,0%",
+          "title_zh": "德国10月工业订单意外下降3.1%，此前预期为增长1.0%",
+          "source": "Reuters (Investing.com)",
+          "date": "7 Dec",
+          "url": "https://www.investing.com/news/economic-indicators/german-industrial-orders-fall-31-in-october-5070041",
+          "level": "orange",
+          "why": "Germany is Europe's biggest economy; a surprise drop can hurt its carmakers and machine builders.",
+          "why_fr": "Première économie d'Europe : cette surprise peut peser sur l'automobile et les machines allemandes.",
+          "why_es": "Es la mayor economía de Europa: la sorpresa puede lastrar a sus fabricantes de coches y maquinaria.",
+          "why_de": "Europas größte Volkswirtschaft: Der Rückgang kann Auto- und Maschinenbauaktien belasten.",
+          "why_ru": "Это крупнейшая экономика Европы: спад может ударить по её автопрому и машиностроению.",
+          "why_zh": "德国是欧洲最大经济体，订单意外下滑可能拖累其汽车和机械股。",
+          "breaking": true
+        },
         {
           "title": "European stock futures fall: DAX −0.7%, Euro Stoxx 50 −0.6%, as Nvidia worries spread",
           "title_fr": "Les futures européens reculent : DAX −0,7 %, Euro Stoxx 50 −0,6 %, les craintes sur Nvidia s'étendent",
