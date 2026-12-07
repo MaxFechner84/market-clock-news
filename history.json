@@ -373,9 +373,9 @@
     {
       "date": "2026-12-07",
       "region": "am",
-      "edition": "morning",
-      "level": "orange",
-      "note": "Nvidia's filing crisis weighs on futures; Fed rate decision Wednesday, US CPI Thursday",
+      "edition": "us-preopen",
+      "level": "red",
+      "note": "Tesla slides as SpaceX merger talks end; Nvidia falls again; Fed decision Wednesday",
       "outcome": null,
       "move": null,
       "hit": null
@@ -383,9 +383,9 @@
     {
       "date": "2026-12-07",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Futures point lower on AI worries; BoE's Bailey and euro-area GDP this morning",
+      "note": "Shares flat: banks offset weak German orders and Vestas' plunge; Fed on Wednesday",
       "outcome": null,
       "move": null,
       "hit": null
