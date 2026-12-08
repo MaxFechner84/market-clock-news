@@ -403,9 +403,9 @@
     {
       "date": "2026-12-08",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Fed meeting starts, hike expected Wednesday; Nvidia faces a filing deadline the same day",
+      "note": "Chips lead a premarket rebound; Fed decision and Nvidia's filing deadline on Wednesday",
       "outcome": null,
       "move": null,
       "hit": null
@@ -413,9 +413,9 @@
     {
       "date": "2026-12-08",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Thyssenkrupp flags car-sector crisis; BAT update and German output at 07:00 UTC",
+      "note": "Thyssenkrupp dives 10%, German output slumps; French budget in focus, Fed on Wednesday",
       "outcome": null,
       "move": null,
       "hit": null
