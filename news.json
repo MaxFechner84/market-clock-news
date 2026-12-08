@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T13:30:59Z",
-  "edition": "us-preopen",
+  "updatedAt": "2026-12-08T17:49:27Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "orange",
@@ -164,7 +164,7 @@
       "note_de": "Thyssenkrupp −10 %, deutsche Produktion bricht ein; Frankreichs Etat, Mittwoch Fed",
       "note_ru": "Thyssenkrupp −10%, выпуск в Германии упал; в фокусе бюджет Франции, в среду ФРС",
       "note_zh": "蒂森克虏伯大跌10%，德国产出骤降；关注法国预算案及周三美联储",
-      "pulse": "STOXX 600 +0.3% · DAX +0.2% · CAC 40 +0.2% · FTSE 100 −0.1% (12:20 UTC) · Brent $90.5",
+      "pulse": "CAC 40 closed −0.4% · DAX −0.2%",
       "events": [
         {
           "time": "2026-12-08T06:00:00Z",
@@ -208,6 +208,25 @@
         }
       ],
       "stories": [
+        {
+          "title": "Stellantis shares fall about 5% to below €3, their lowest since the carmaker was formed in 2021",
+          "title_fr": "Stellantis recule d'environ 5 % et passe sous 3 €, au plus bas depuis la création du groupe en 2021",
+          "title_es": "Stellantis cae cerca de un 5% y baja de los 3 €, su mínimo desde la creación del grupo en 2021",
+          "title_de": "Stellantis-Aktie fällt um rund 5 % unter 3 € – tiefster Stand seit Gründung des Konzerns 2021",
+          "title_ru": "Акции Stellantis упали примерно на 5%, ниже 3 €, — минимум с момента создания автоконцерна в 2021 году",
+          "title_zh": "Stellantis股价下跌约5%，跌破3欧元，创2021年公司成立以来新低",
+          "source": "Reuters (Global Banking & Finance)",
+          "date": "8 Dec",
+          "url": "https://www.globalbankingandfinance.com/stellantis-shares-dip-3-lowest-price-since-carmakers/",
+          "level": "orange",
+          "why": "A heavy fall for one of Europe's big carmakers, but one company rarely moves the whole market.",
+          "why_fr": "Forte baisse d'un grand constructeur, mais une seule valeur fait rarement bouger tout le marché.",
+          "why_es": "Fuerte caída de un gran fabricante europeo, pero una sola empresa rara vez mueve todo el mercado.",
+          "why_de": "Kräftiges Minus eines großen Autobauers, doch eine Aktie allein bewegt selten den Gesamtmarkt.",
+          "why_ru": "Сильное падение крупного автоконцерна, но одна компания редко двигает весь рынок.",
+          "why_zh": "欧洲大型车企股价大跌，但单一公司很少能左右整个市场。",
+          "breaking": true
+        },
         {
           "title": "Thyssenkrupp shares fall about 10% after it warns free cash flow will stay negative this year",
           "title_fr": "Thyssenkrupp perd environ 10 % : son flux de trésorerie restera négatif cette année",
@@ -279,24 +298,6 @@
           "why_de": "Ein Londoner Schwergewicht: Die Aktie verlor am Morgen rund 3 % wegen des vorsichtigen Ausblicks.",
           "why_ru": "Один из гигантов Лондонской биржи: акции упали примерно на 3% из-за осторожного прогноза.",
           "why_zh": "伦敦股市权重股，因展望谨慎，今早股价下跌约3%。"
-        },
-        {
-          "title": "European shares open higher, led by banks and defence, as oil eases and investors wait for the Fed",
-          "title_fr": "Les Bourses européennes ouvrent en hausse, tirées par les banques et la défense, dans l'attente de la Fed et avec un pétrole en repli",
-          "title_es": "Las bolsas europeas abren al alza con banca y defensa, mientras el petróleo cede y se espera a la Fed",
-          "title_de": "Europas Börsen starten fester, Banken und Rüstung vorn; Öl gibt nach, Anleger warten auf die Fed",
-          "title_ru": "Европейские акции открылись ростом во главе с банками и оборонкой: нефть дешевеет, рынок ждёт ФРС",
-          "title_zh": "银行和国防股领涨，欧股高开，油价回落，投资者静待美联储",
-          "source": "Reuters (WHTC)",
-          "date": "8 Dec",
-          "url": "https://whtc.com/2026/12/08/european-shares-rise-as-lower-oil-supports-sentiment-thysenkrupp-falls/",
-          "level": "green",
-          "why": "A small, calm move already in prices; the real test is the Fed on Wednesday.",
-          "why_fr": "Un mouvement modeste, déjà dans les cours ; le vrai test sera la Fed mercredi.",
-          "why_es": "Un movimiento pequeño, ya en los precios; la prueba real es la Fed el miércoles.",
-          "why_de": "Eine kleine, schon eingepreiste Bewegung; der echte Test ist die Fed am Mittwoch.",
-          "why_ru": "Небольшое движение уже в ценах; настоящая проверка — ФРС в среду.",
-          "why_zh": "波动不大且已反映在股价中，真正的考验是周三的美联储。"
         }
       ]
     },
