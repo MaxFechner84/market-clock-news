@@ -376,9 +376,9 @@
       "edition": "us-preopen",
       "level": "red",
       "note": "Tesla slides as SpaceX merger talks end; Nvidia falls again; Fed decision Wednesday",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -0.95,
+      "hit": false
     },
     {
       "date": "2026-12-07",
@@ -386,9 +386,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Shares flat: banks offset weak German orders and Vestas' plunge; Fed on Wednesday",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -0.37,
+      "hit": false
     },
     {
       "date": "2026-12-07",
@@ -396,6 +396,36 @@
       "edition": "morning",
       "level": "red",
       "note": "Taiwan sinks 5% as Nvidia reviews shipments; Australia's rate decision on Tuesday",
+      "outcome": "scored",
+      "move": -0.09,
+      "hit": false
+    },
+    {
+      "date": "2026-12-08",
+      "region": "am",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Fed meeting starts, hike expected Wednesday; Nvidia faces a filing deadline the same day",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-08",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Thyssenkrupp flags car-sector crisis; BAT update and German output at 07:00 UTC",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-08",
+      "region": "as",
+      "edition": "morning",
+      "level": "red",
+      "note": "RBA held rates at 4.85%; Japan's economy shrank more than thought; China CPI Wednesday",
       "outcome": null,
       "move": null,
       "hit": null
