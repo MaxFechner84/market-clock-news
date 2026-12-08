@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T06:43:41Z",
-  "edition": "morning",
+  "updatedAt": "2026-12-08T09:49:27Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "orange",
@@ -122,13 +122,13 @@
     },
     "eu": {
       "level": "orange",
-      "note": "Thyssenkrupp flags car-sector crisis; BAT update and German output at 07:00 UTC",
-      "note_fr": "Thyssenkrupp alerte sur la crise auto ; BAT et production allemande à 07:00 UTC",
-      "note_es": "Thyssenkrupp alerta de la crisis del automóvil; BAT y producción alemana a las 07:00 UTC",
-      "note_de": "Thyssenkrupp warnt vor Autokrise; BAT-Update und deutsche Produktion um 07:00 UTC",
-      "note_ru": "Thyssenkrupp предупреждает о кризисе автопрома; в 07:00 UTC — BAT и выпуск в Германии",
-      "note_zh": "蒂森克虏伯警示汽车业危机；07:00 UTC关注英美烟草与德国工业产出",
-      "pulse": "STOXX 600 closed −0.25% · DAX −0.5% · Euro Stoxx 50 futures +0.7% · Brent $89.6",
+      "note": "German output slumps 2.8% and BAT disappoints, but shares edge up before the Fed",
+      "note_fr": "Production allemande : −2,8 %, BAT déçoit, mais les Bourses montent un peu avant la Fed",
+      "note_es": "La producción alemana cae un 2,8% y BAT decepciona, pero las bolsas suben antes de la Fed",
+      "note_de": "Deutsche Produktion −2,8 %, BAT enttäuscht, doch die Börsen legen vor der Fed leicht zu",
+      "note_ru": "Выпуск в Германии упал на 2,8%, BAT разочаровала, но акции чуть растут перед ФРС",
+      "note_zh": "德国工业产出大降2.8%，英美烟草令人失望，但美联储决议前股市小幅上涨",
+      "pulse": "STOXX 600 +0.5% · DAX +0.5% · FTSE 100 +0.3% (morning) · Brent $90.3",
       "events": [
         {
           "time": "2026-12-08T06:00:00Z",
@@ -172,6 +172,44 @@
         }
       ],
       "stories": [
+        {
+          "title": "German industrial output drops 2.8% in October, far worse than the 0.1% dip expected",
+          "title_fr": "La production industrielle allemande chute de 2,8 % en octobre, bien pire que le repli de 0,1 % attendu",
+          "title_es": "La producción industrial alemana cae un 2,8% en octubre, mucho peor que el descenso del 0,1% previsto",
+          "title_de": "Deutsche Industrieproduktion sinkt im Oktober um 2,8 %, weit stärker als die erwarteten 0,1 %",
+          "title_ru": "Промпроизводство Германии упало в октябре на 2,8% — намного хуже ожидавшихся −0,1%",
+          "title_zh": "德国10月工业产出下降2.8%，远差于预期的0.1%降幅",
+          "source": "Reuters (WTVB)",
+          "date": "8 Dec",
+          "url": "https://wtvbam.com/2026/12/08/german-industrial-output-falls-more-than-expected-in-october/",
+          "level": "orange",
+          "why": "A big miss for Europe's largest economy, led by cars, but share prices are still rising today.",
+          "why_fr": "Grosse déception pour la 1re économie d'Europe, due à l'auto, mais la Bourse monte quand même.",
+          "why_es": "Gran decepción en la mayor economía europea, por el automóvil, pero las bolsas siguen subiendo.",
+          "why_de": "Herber Rückschlag für Europas größte Volkswirtschaft wegen der Autos, doch die Börsen steigen.",
+          "why_ru": "Слабые данные крупнейшей экономики Европы из-за автопрома, но акции сегодня всё же растут.",
+          "why_zh": "欧洲最大经济体数据远逊预期，汽车业拖累最大，但今日股市仍在上涨。",
+          "breaking": true
+        },
+        {
+          "title": "British American Tobacco expects 2027 growth similar to this year and plans a £1.5 billion buyback",
+          "title_fr": "British American Tobacco prévoit en 2027 une croissance proche de 2026 et 1,5 milliard de livres de rachats d'actions",
+          "title_es": "British American Tobacco prevé en 2027 un crecimiento similar al de este año y recomprará 1.500 millones de libras",
+          "title_de": "British American Tobacco erwartet 2027 ähnliches Wachstum wie 2026 und plant Aktienrückkauf für 1,5 Mrd. Pfund",
+          "title_ru": "British American Tobacco ждёт в 2027 году роста на уровне этого года и выкупит акции на 1,5 млрд фунтов",
+          "title_zh": "英美烟草预计2027年增速与今年相近，并计划回购15亿英镑股票",
+          "source": "Reuters (Global Banking & Finance)",
+          "date": "8 Dec",
+          "url": "https://www.globalbankingandfinance.com/bat-forecasts-2027-growth-line-2026-unveils-1-95-billion/",
+          "level": "orange",
+          "why": "One of London's biggest companies: its shares fell about 3% this morning on the cautious outlook.",
+          "why_fr": "Poids lourd de la Bourse de Londres : l'action perd environ 3 % sur ces prévisions prudentes.",
+          "why_es": "Es un gigante de la bolsa de Londres: cae cerca del 3% por sus cautas previsiones.",
+          "why_de": "Ein Londoner Schwergewicht: Die Aktie verlor am Morgen rund 3 % wegen des vorsichtigen Ausblicks.",
+          "why_ru": "Один из гигантов Лондонской биржи: акции упали примерно на 3% из-за осторожного прогноза.",
+          "why_zh": "伦敦股市权重股，因展望谨慎，今早股价下跌约3%。",
+          "breaking": true
+        },
         {
           "title": "Thyssenkrupp books €400 million in restructuring costs and warns of more cuts at its car-parts arm",
           "title_fr": "Thyssenkrupp passe 400 millions d'euros de charges de restructuration et annonce d'autres mesures dans l'automobile",
