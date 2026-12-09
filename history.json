@@ -406,9 +406,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Chips lead a premarket rebound; Fed decision and Nvidia's filing deadline on Wednesday",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 0.45,
+      "hit": true
     },
     {
       "date": "2026-12-08",
@@ -416,9 +416,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Thyssenkrupp dives 10%, German output slumps; French budget in focus, Fed on Wednesday",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -0.22,
+      "hit": false
     },
     {
       "date": "2026-12-08",
@@ -426,6 +426,36 @@
       "edition": "morning",
       "level": "red",
       "note": "RBA held rates at 4.85%; Japan's economy shrank more than thought; China CPI Wednesday",
+      "outcome": "scored",
+      "move": 0.78,
+      "hit": false
+    },
+    {
+      "date": "2026-12-09",
+      "region": "am",
+      "edition": "morning",
+      "level": "red",
+      "note": "Fed decision at 19:00 UTC; Nvidia's overdue report due today; Nasdaq futures −1%",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-09",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Fed decision tonight; EU unveils China supply tools; Lagarde speaks at 09:10 UTC",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-09",
+      "region": "as",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Chip stocks drag Nikkei down 1.1%, Tokyo Electron −8%; Fed decision overnight",
       "outcome": null,
       "move": null,
       "hit": null
