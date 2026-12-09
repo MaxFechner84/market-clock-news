@@ -433,9 +433,9 @@
     {
       "date": "2026-12-09",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "red",
-      "note": "Fed decision at 19:00 UTC; Nvidia's overdue report due today; Nasdaq futures −1%",
+      "note": "Fed decision at 19:00 UTC; Nvidia's filing deadline is today; Nasdaq futures −1.1%",
       "outcome": null,
       "move": null,
       "hit": null
@@ -443,9 +443,9 @@
     {
       "date": "2026-12-09",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Fed decision tonight; EU unveils China supply tools; Lagarde speaks at 09:10 UTC",
+      "note": "EU unveils China trade tools; chip stocks slip on Nvidia; Fed decision at 19:00 UTC",
       "outcome": null,
       "move": null,
       "hit": null
