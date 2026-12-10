@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-10T13:39:40Z",
-  "edition": "us-preopen",
+  "updatedAt": "2026-12-10T15:52:27Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "red",
-      "note": "US inflation in line (−0.1% m/m, core +0.2%); Huang's House hearing; Adobe −6.5%",
-      "note_fr": "Inflation américaine conforme (−0,1 %, sous-jacente +0,2 %) ; audition de Huang ; Adobe −6,5 %",
-      "note_es": "Inflación de EE. UU. en línea (−0,1%, subyacente +0,2%); comparecencia de Huang; Adobe −6,5%",
-      "note_de": "US-Inflation wie erwartet (−0,1 %, Kern +0,2 %); Huang-Anhörung; Adobe −6,5 %",
-      "note_ru": "Инфляция в США по прогнозу (−0,1%, базовая +0,2%); слушания Хуанга; Adobe −6,5%",
-      "note_zh": "美国通胀符合预期（环比−0.1%，核心+0.2%）；黄仁勋出席听证；Adobe跌6.5%",
-      "pulse": "S&P 500 closed +0.1% · S&P 500 futures −0.6% · Nasdaq 100 futures −0.9% · VIX 21.3 · US 10-yr 4.94% (12:45 UTC, before CPI)",
+      "note": "AI funding scare after Nscale pause drags Wall Street down; Dow off nearly 2%",
+      "note_fr": "Crainte sur le financement de l'IA après la pause de Nscale : le Dow recule de près de 2 %",
+      "note_es": "Temor por la financiación de la IA tras la pausa de Nscale: el Dow cae casi un 2%",
+      "note_de": "KI-Finanzierungssorgen nach Nscale-Stopp belasten Wall Street; Dow fast 2 % im Minus",
+      "note_ru": "Опасения за финансирование ИИ после паузы Nscale давят на рынок; Dow теряет почти 2%",
+      "note_zh": "Nscale暂停项目引发AI融资担忧，华尔街走低，道指跌近2%",
+      "pulse": "S&P 500 −1.5% · Dow −1.9% (about −980 pts) · US CPI 3.7% y/y (10 Dec, morning New York session)",
       "events": [
         {
           "time": "2026-12-10T13:30:00Z",
@@ -65,6 +65,25 @@
       ],
       "stories": [
         {
+          "title": "Wall Street sells off as Nscale pauses a giant AI data center over funding, reviving AI-spending fears",
+          "title_fr": "Wall Street recule nettement : Nscale suspend un gigantesque data center IA faute de financement, ravivant les craintes sur l'IA",
+          "title_es": "Wall Street cae con fuerza: Nscale paraliza un gigantesco centro de datos de IA por falta de financiación y reaviva los temores",
+          "title_de": "Wall Street unter Druck: Nscale stoppt riesiges KI-Rechenzentrum mangels Finanzierung und schürt Sorgen um KI-Ausgaben",
+          "title_ru": "Уолл-стрит падает: Nscale приостановила гигантский ИИ-дата-центр из-за нехватки денег, вновь пугая рынок расходами на ИИ",
+          "title_zh": "Nscale因融资不足暂停一座大型AI数据中心建设，引发AI投资担忧，华尔街大跌",
+          "source": "AP",
+          "date": "10 Dec",
+          "url": "https://www.wccbcharlotte.com/2026/12/10/us-stocks-fall-following-the-latest-reminder-that-inflation-remains-too-high-for-most-people/",
+          "level": "red",
+          "why": "Doubts about funding for AI projects are dragging the whole US market down today.",
+          "why_fr": "Les doutes sur le financement des projets d'IA font reculer tout le marché américain aujourd'hui.",
+          "why_es": "Las dudas sobre la financiación de proyectos de IA arrastran hoy a todo el mercado estadounidense.",
+          "why_de": "Zweifel an der Finanzierung von KI-Projekten drücken heute den gesamten US-Markt.",
+          "why_ru": "Сомнения в финансировании ИИ-проектов сегодня тянут вниз весь рынок США.",
+          "why_zh": "市场对AI项目融资的担忧今天拖累整个美国股市。",
+          "breaking": true
+        },
+        {
           "title": "US inflation matched forecasts in November: prices fell 0.1% on the month, core prices rose 0.2%",
           "title_fr": "L'inflation américaine conforme aux attentes en novembre : prix en baisse de 0,1 % sur un mois, inflation sous-jacente à +0,2 %",
           "title_es": "La inflación de EE. UU. cumple las previsiones en noviembre: los precios bajan un 0,1% mensual y la subyacente sube un 0,2%",
@@ -117,24 +136,6 @@
           "why_de": "Nvidia ist der größte US-Konzern – Neuigkeiten dazu können den ganzen Techsektor bewegen.",
           "why_ru": "Nvidia — крупнейшая компания США, поэтому новости о ней могут сдвинуть весь техсектор.",
           "why_zh": "英伟达是美国市值最大的股票，相关消息可能带动整个科技板块。"
-        },
-        {
-          "title": "Adobe falls 6.5% after hours as its 2027 sales forecast misses estimates",
-          "title_fr": "Adobe recule de 6,5 % après la clôture, sa prévision de ventes 2027 déçoit",
-          "title_es": "Adobe cae un 6,5% tras el cierre porque su previsión de ventas para 2027 decepciona",
-          "title_de": "Adobe fällt nachbörslich um 6,5 %, Umsatzprognose für 2027 verfehlt die Erwartungen",
-          "title_ru": "Акции Adobe упали на 6,5% после закрытия: прогноз выручки на 2027 год ниже ожиданий",
-          "title_zh": "Adobe盘后下跌6.5%，2027财年营收指引低于预期",
-          "source": "Yahoo Finance",
-          "date": "9 Dec",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-shares-fall-q4-beat-214330708.html",
-          "level": "orange",
-          "why": "Adobe is a large software company; a weak outlook adds to worries about tech stocks.",
-          "why_fr": "Adobe est un grand éditeur de logiciels : une prévision faible ravive les craintes sur la tech.",
-          "why_es": "Adobe es una gran empresa de software; una previsión floja aviva las dudas sobre la tecnología.",
-          "why_de": "Adobe ist ein großer Softwarekonzern; ein schwacher Ausblick verstärkt Sorgen um Techwerte.",
-          "why_ru": "Adobe — крупная софтверная компания; слабый прогноз усиливает тревогу за техсектор.",
-          "why_zh": "Adobe是大型软件公司，疲弱的指引加剧了市场对科技股的担忧。"
         },
         {
           "title": "Broadcom rises over 2% after hours as fourth-quarter results and its sales forecast beat estimates",
