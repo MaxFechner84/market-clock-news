@@ -436,9 +436,9 @@
       "edition": "us-preopen",
       "level": "red",
       "note": "Fed decision at 19:00 UTC; Nvidia's filing deadline is today; Nasdaq futures −1.1%",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 0.05,
+      "hit": false
     },
     {
       "date": "2026-12-09",
@@ -446,9 +446,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "EU unveils China trade tools; chip stocks slip on Nvidia; Fed decision at 19:00 UTC",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 0.39,
+      "hit": false
     },
     {
       "date": "2026-12-09",
@@ -456,6 +456,36 @@
       "edition": "morning",
       "level": "orange",
       "note": "Chip stocks drag Nikkei down 1.1%, Tokyo Electron −8%; Fed decision overnight",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-10",
+      "region": "am",
+      "edition": "morning",
+      "level": "red",
+      "note": "US inflation data at 13:30 UTC after the Fed's hike; Nasdaq futures −1.1%",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-10",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "US inflation data at 13:30 UTC; ECB expected to raise rates next Thursday",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-10",
+      "region": "as",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Asian stocks rally after the Fed hike, led by chipmakers; BoJ decision due 18 December",
       "outcome": null,
       "move": null,
       "hit": null
