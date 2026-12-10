@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:52:27Z",
+  "updatedAt": "2026-12-10T22:00:09Z",
   "edition": "breaking",
   "regions": {
     "am": {
@@ -274,16 +274,35 @@
       ]
     },
     "as": {
-      "level": "orange",
-      "note": "Asian stocks rally after the Fed hike, led by chipmakers; BoJ decision due 18 December",
-      "note_fr": "Les Bourses asiatiques montent après la Fed, portées par les puces ; décision de la BoJ le 18 décembre",
-      "note_es": "Las bolsas asiáticas suben tras la Fed, con los chips al frente; decisión del BoJ el 18 de diciembre",
-      "note_de": "Asiens Börsen steigen nach der Fed, angeführt von Chipwerten; BoJ-Entscheid am 18. Dezember",
-      "note_ru": "Азиатские акции растут после ФРС во главе с чипмейкерами; решение Банка Японии 18 декабря",
-      "note_zh": "美联储加息后亚股走高，芯片股领涨；日本央行12月18日公布决议",
-      "pulse": "Nikkei +0.9% · Kospi +2.0% · Shanghai +1.1% · Taiex +0.8% · Hang Seng flat · ASX 200 +0.3% (04:29 UTC)",
+      "level": "red",
+      "note": "Wall Street's 3% rout hits Asia: Nikkei futures down 2.9%; BoJ decision due 18 December",
+      "note_fr": "Chute de 3 % à Wall Street : futures Nikkei −2,9 % ; décision de la BoJ le 18 décembre",
+      "note_es": "Wall Street cae un 3%: futuros del Nikkei −2,9%; decisión del BoJ el 18 de diciembre",
+      "note_de": "Wall Street −3 % trifft Asien: Nikkei-Futures −2,9 %; BoJ-Entscheid am 18. Dezember",
+      "note_ru": "Обвал Уолл-стрит на 3%: фьючерсы Nikkei −2,9%; решение Банка Японии 18 декабря",
+      "note_zh": "华尔街暴跌3%冲击亚洲：日经期货跌2.9%；日本央行12月18日公布决议",
+      "pulse": "Nikkei futures 58,300 (−2.9%, Osaka night close) · Wall St 10 Dec close: S&P 500 −2.9% · Nasdaq −3.0% · Dow −3.1%",
       "events": [],
       "stories": [
+        {
+          "title": "Nikkei futures sink 2.9% overnight after Wall Street's 3% plunge, pointing to a sharp fall in Tokyo",
+          "title_fr": "Les contrats à terme sur le Nikkei chutent de 2,9 % dans la nuit après la plongée de 3 % de Wall Street, Tokyo attendu en forte baisse",
+          "title_es": "Los futuros del Nikkei caen un 2,9% de madrugada tras el desplome del 3% de Wall Street y anticipan una fuerte caída en Tokio",
+          "title_de": "Nikkei-Futures fallen über Nacht um 2,9 % nach dem 3-%-Einbruch der Wall Street – Tokio droht ein deutliches Minus",
+          "title_ru": "Фьючерсы на Nikkei ночью упали на 2,9% после обвала Уолл-стрит на 3%, Токио ждёт резкое снижение",
+          "title_zh": "华尔街暴跌3%后，日经指数期货夜盘下跌2.9%，预示东京股市将大幅走低",
+          "source": "Nikkei",
+          "date": "11 Dec",
+          "url": "https://www.nikkei.com/article/DGXZQOFL1102L0R11C26A2000000/",
+          "level": "red",
+          "why": "Wall Street's AI sell-off is spreading to Asia; futures signal a big drop at Tokyo's open.",
+          "why_fr": "La vente massive liée à l'IA à Wall Street gagne l'Asie ; les contrats à terme annoncent une forte baisse à l'ouverture de Tokyo.",
+          "why_es": "La ola de ventas por la IA en Wall Street se extiende a Asia; los futuros apuntan a una fuerte caída en la apertura de Tokio.",
+          "why_de": "Der KI-Ausverkauf an der Wall Street greift auf Asien über; Futures deuten auf ein deutliches Minus zur Eröffnung in Tokio.",
+          "why_ru": "Распродажа акций ИИ на Уолл-стрит перекидывается на Азию; фьючерсы указывают на сильное падение при открытии Токио.",
+          "why_zh": "华尔街的AI抛售潮正蔓延至亚洲；期货预示东京开盘将大幅下跌。",
+          "breaking": true
+        },
         {
           "title": "Asian markets rally after the Fed hike: Kospi up as much as 3.5%, Nikkei up 1.8% early",
           "title_fr": "Les marchés asiatiques rebondissent après la hausse de la Fed : le Kospi gagne jusqu'à 3,5 %, le Nikkei 1,8 % en début de séance",
