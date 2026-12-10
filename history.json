@@ -463,9 +463,9 @@
     {
       "date": "2026-12-10",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "red",
-      "note": "US inflation data at 13:30 UTC after the Fed's hike; Nasdaq futures −1.1%",
+      "note": "US inflation in line (−0.1% m/m, core +0.2%); Huang's House hearing; Adobe −6.5%",
       "outcome": null,
       "move": null,
       "hit": null
@@ -473,9 +473,9 @@
     {
       "date": "2026-12-10",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "US inflation data at 13:30 UTC; ECB expected to raise rates next Thursday",
+      "note": "Autos and tech pull STOXX 600 down 0.6% after the Fed; ECB expected to hike next Thursday",
       "outcome": null,
       "move": null,
       "hit": null
