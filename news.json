@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:49:09Z",
+  "updatedAt": "2026-12-11T11:49:14Z",
   "edition": "breaking",
   "regions": {
     "am": {
@@ -128,13 +128,13 @@
     },
     "eu": {
       "level": "red",
-      "note": "Broad sell-off: STOXX 600 −1.6%, DAX −2.7% as chip stocks sink; ECB next Thursday",
-      "note_fr": "Repli généralisé : STOXX 600 −1,6 %, DAX −2,7 %, les semi-conducteurs chutent ; BCE jeudi prochain",
-      "note_es": "Venta generalizada: STOXX 600 −1,6%, DAX −2,7% con los chips a la baja; BCE el próximo jueves",
-      "note_de": "Breiter Ausverkauf: STOXX 600 −1,6 %, DAX −2,7 %, Chipwerte brechen ein; EZB nächsten Donnerstag",
-      "note_ru": "Массовые продажи: STOXX 600 −1,6%, DAX −2,7%, чипмейкеры падают; ЕЦБ — в следующий четверг",
-      "note_zh": "全面抛售：STOXX 600跌1.6%，DAX跌2.7%，芯片股大跌；欧洲央行下周四议息",
-      "pulse": "STOXX 600 −1.6% (08:07 GMT) · DAX −2.7% · Euro Stoxx 50 −2.6% · FTSE 100 −1.7% (09:30 GMT)",
+      "note": "Broad sell-off: STOXX 600 −2%, energy hit as oil sinks; ECB next Thursday",
+      "note_fr": "Repli général : STOXX 600 −2 %, l'énergie chute avec le pétrole ; BCE jeudi prochain",
+      "note_es": "Ventas generalizadas: STOXX 600 −2 %, energía a la baja con el crudo; BCE el jueves",
+      "note_de": "Breiter Ausverkauf: STOXX 600 −2 %, Energie leidet unter Ölpreis; EZB nächsten Donnerstag",
+      "note_ru": "Массовые продажи: STOXX 600 −2%, энергетика падает вслед за нефтью; ЕЦБ в четверг",
+      "note_zh": "全面抛售：STOXX 600跌2%，油价下挫拖累能源股；欧洲央行下周四议息",
+      "pulse": "STOXX 600 −2.0% · CAC 40 −2.0% · FTSE 100 −1.8% (09:33 GMT) · Brent −4.6% at $86.06 (08:52 GMT)",
       "events": [
         {
           "time": "2026-12-11T07:00:00Z",
@@ -185,6 +185,25 @@
           "why_de": "Der gesamte europäische Markt fällt heute um mehr als 1,5 %, der DAX verliert rund 2,7 %.",
           "why_ru": "Весь европейский рынок сегодня падает более чем на 1,5%, DAX теряет около 2,7%.",
           "why_zh": "欧洲整体市场今日跌幅超过1.5%，德国DAX指数下跌约2.7%。",
+          "breaking": true
+        },
+        {
+          "title": "Brent oil briefly drops below $85, its lowest since August, on hopes of Middle East de-escalation",
+          "title_fr": "Le Brent passe brièvement sous 85 dollars, au plus bas depuis août, sur l'espoir d'une désescalade au Moyen-Orient",
+          "title_es": "El Brent cae brevemente por debajo de 85 dólares, mínimo desde agosto, ante la esperanza de una desescalada en Oriente Medio",
+          "title_de": "Brent-Öl fällt zeitweise unter 85 Dollar, den tiefsten Stand seit August – Hoffnung auf Entspannung in Nahost",
+          "title_ru": "Нефть Brent ненадолго опустилась ниже $85 — минимум с августа — на надеждах на деэскалацию на Ближнем Востоке",
+          "title_zh": "布伦特原油一度跌破每桶85美元，创8月以来新低，市场期待中东局势降温",
+          "source": "Press Association (Yahoo News)",
+          "date": "11 Dec",
+          "url": "https://uk.news.yahoo.com/oil-prices-sink-lowest-level-111414535.html",
+          "level": "orange",
+          "why": "A sharp oil drop hits energy companies, a big part of Europe's stock indexes.",
+          "why_fr": "La forte baisse du pétrole pèse sur les valeurs énergétiques, très présentes dans les indices européens.",
+          "why_es": "La fuerte caída del petróleo castiga a las energéticas, con mucho peso en los índices europeos.",
+          "why_de": "Der starke Ölpreisrückgang belastet Energiewerte, die in Europas Indizes stark vertreten sind.",
+          "why_ru": "Резкое падение нефти бьёт по энергетическим компаниям, которые много весят в европейских индексах.",
+          "why_zh": "油价大跌拖累能源股，而能源股在欧洲股指中占比较大。",
           "breaking": true
         },
         {
@@ -240,24 +259,6 @@
           "why_de": "Höhere EZB-Zinsen verteuern Kredite und belasten die Aktienkurse.",
           "why_ru": "Более высокие ставки ЕЦБ удорожают кредиты, что давит на акции.",
           "why_zh": "欧洲央行加息会推高借贷成本，从而拖累股价。"
-        },
-        {
-          "title": "Aker falls 7.5% after its portfolio company Nscale pauses a US data centre",
-          "title_fr": "Aker chute de 7,5 % après la pause d'un centre de données américain de sa participation Nscale",
-          "title_es": "Aker cae un 7,5% después de que su participada Nscale paralice un centro de datos en EE. UU.",
-          "title_de": "Aker fällt um 7,5 %, nachdem die Beteiligung Nscale ein US-Rechenzentrum auf Eis legt",
-          "title_ru": "Aker упала на 7,5% после того, как её портфельная компания Nscale приостановила дата-центр в США",
-          "title_zh": "旗下投资公司Nscale暂停美国数据中心建设，Aker股价下跌7.5%",
-          "source": "Reuters",
-          "date": "10 Dec",
-          "url": "https://www.lse.co.uk/news/european-shares-slides-lower-after-hawkish-fed-tech-chemicals-weigh-0xtn0u7xls7ku87.html",
-          "level": "green",
-          "why": "A single company's drop has little effect on the wider European market.",
-          "why_fr": "La chute d'une seule société a peu d'effet sur l'ensemble du marché européen.",
-          "why_es": "La caída de una sola empresa apenas afecta al conjunto del mercado europeo.",
-          "why_de": "Der Kursrutsch eines einzelnen Unternehmens wirkt sich kaum auf den Gesamtmarkt aus.",
-          "why_ru": "Падение одной компании мало влияет на весь европейский рынок.",
-          "why_zh": "单一公司下跌对欧洲整体市场影响不大。"
         }
       ]
     },
