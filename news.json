@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T06:50:16Z",
-  "edition": "morning",
+  "updatedAt": "2026-12-11T09:49:09Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "red",
@@ -127,14 +127,14 @@
       ]
     },
     "eu": {
-      "level": "orange",
-      "note": "Wall St rout to weigh at the open: FTSE futures −0.9%; ECB and BoE decide next Thursday",
-      "note_fr": "La débâcle de Wall Street pèsera à l'ouverture : FTSE à terme −0,9 % ; BCE et BoE jeudi prochain",
-      "note_es": "El desplome de Wall Street lastrará la apertura: futuros del FTSE −0,9%; BCE y BoE el próximo jueves",
-      "note_de": "Wall-Street-Einbruch belastet den Start: FTSE-Futures −0,9 %; EZB und BoE entscheiden nächsten Donnerstag",
-      "note_ru": "Обвал Уолл-стрит надавит на открытие: фьючерсы FTSE −0,9%; ЕЦБ и Банк Англии — в следующий четверг",
-      "note_zh": "华尔街暴跌将拖累开盘：富时期货−0.9%；欧洲央行和英国央行下周四议息",
-      "pulse": "STOXX 600 closed −1.3% · FTSE 100 futures −0.9% · Brent −2.1% at $88.33",
+      "level": "red",
+      "note": "Broad sell-off: STOXX 600 −1.6%, DAX −2.7% as chip stocks sink; ECB next Thursday",
+      "note_fr": "Repli généralisé : STOXX 600 −1,6 %, DAX −2,7 %, les semi-conducteurs chutent ; BCE jeudi prochain",
+      "note_es": "Venta generalizada: STOXX 600 −1,6%, DAX −2,7% con los chips a la baja; BCE el próximo jueves",
+      "note_de": "Breiter Ausverkauf: STOXX 600 −1,6 %, DAX −2,7 %, Chipwerte brechen ein; EZB nächsten Donnerstag",
+      "note_ru": "Массовые продажи: STOXX 600 −1,6%, DAX −2,7%, чипмейкеры падают; ЕЦБ — в следующий четверг",
+      "note_zh": "全面抛售：STOXX 600跌1.6%，DAX跌2.7%，芯片股大跌；欧洲央行下周四议息",
+      "pulse": "STOXX 600 −1.6% (08:07 GMT) · DAX −2.7% · Euro Stoxx 50 −2.6% · FTSE 100 −1.7% (09:30 GMT)",
       "events": [
         {
           "time": "2026-12-11T07:00:00Z",
@@ -168,6 +168,25 @@
         }
       ],
       "stories": [
+        {
+          "title": "European shares slide 1.6% early Friday, heading for a near-3% weekly loss on Fed and AI fears",
+          "title_fr": "Les actions européennes reculent de 1,6 % vendredi matin et filent vers une perte hebdomadaire de près de 3 % sur fond de craintes liées à la Fed et à l'IA",
+          "title_es": "Las bolsas europeas caen un 1,6% el viernes por la mañana y se encaminan a una pérdida semanal de casi el 3% por los temores sobre la Fed y la IA",
+          "title_de": "Europas Aktien fallen am Freitagmorgen um 1,6 % und steuern auf einen Wochenverlust von fast 3 % zu – Sorgen um Fed und KI",
+          "title_ru": "Европейские акции в пятницу утром падают на 1,6% и идут к недельному снижению почти на 3% на опасениях из-за ФРС и ИИ",
+          "title_zh": "受美联储和人工智能担忧影响，欧洲股市周五早盘下跌1.6%，本周累计跌幅将近3%",
+          "source": "Reuters",
+          "date": "11 Dec",
+          "url": "https://investing.com/news/economy-news/european-shares-head-for-weekly-loss-as-hawkish-fed-outlook-ai-concerns-weigh-5081282",
+          "level": "red",
+          "why": "Europe's whole market is falling more than 1.5% today, with the DAX down about 2.7%.",
+          "why_fr": "L'ensemble du marché européen recule de plus de 1,5 % aujourd'hui, le DAX cédant environ 2,7 %.",
+          "why_es": "Todo el mercado europeo cae hoy más de un 1,5%, con el DAX bajando cerca de un 2,7%.",
+          "why_de": "Der gesamte europäische Markt fällt heute um mehr als 1,5 %, der DAX verliert rund 2,7 %.",
+          "why_ru": "Весь европейский рынок сегодня падает более чем на 1,5%, DAX теряет около 2,7%.",
+          "why_zh": "欧洲整体市场今日跌幅超过1.5%，德国DAX指数下跌约2.7%。",
+          "breaking": true
+        },
         {
           "title": "STOXX 600 fell 1.3% as chemicals and tech led losses after the Fed signalled more hikes",
           "title_fr": "Le STOXX 600 a perdu 1,3 %, chimie et tech en tête des baisses après le signal de nouvelles hausses de la Fed",
