@@ -456,9 +456,9 @@
       "edition": "morning",
       "level": "orange",
       "note": "Chip stocks drag Nikkei down 1.1%, Tokyo Electron −8%; Fed decision overnight",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -0.8,
+      "hit": true
     },
     {
       "date": "2026-12-10",
@@ -466,9 +466,9 @@
       "edition": "us-preopen",
       "level": "red",
       "note": "US inflation in line (−0.1% m/m, core +0.2%); Huang's House hearing; Adobe −6.5%",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -2.93,
+      "hit": true
     },
     {
       "date": "2026-12-10",
@@ -476,9 +476,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Autos and tech pull STOXX 600 down 0.6% after the Fed; ECB expected to hike next Thursday",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -1.21,
+      "hit": true
     },
     {
       "date": "2026-12-10",
@@ -486,6 +486,36 @@
       "edition": "morning",
       "level": "orange",
       "note": "Asian stocks rally after the Fed hike, led by chipmakers; BoJ decision due 18 December",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-11",
+      "region": "am",
+      "edition": "morning",
+      "level": "red",
+      "note": "AI-funding fears after the S&P 500's 2.9% drop; shutdown vote due before midnight",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-11",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Wall St rout to weigh at the open: FTSE futures −0.9%; ECB and BoE decide next Thursday",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-11",
+      "region": "as",
+      "edition": "morning",
+      "level": "red",
+      "note": "Asia sinks after Wall St rout: Nikkei −3%, Kospi −4.3%; BoJ expected to hike next week",
       "outcome": null,
       "move": null,
       "hit": null
