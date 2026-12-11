@@ -486,16 +486,16 @@
       "edition": "morning",
       "level": "orange",
       "note": "Asian stocks rally after the Fed hike, led by chipmakers; BoJ decision due 18 December",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 0.35,
+      "hit": false
     },
     {
       "date": "2026-12-11",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "red",
-      "note": "AI-funding fears after the S&P 500's 2.9% drop; shutdown vote due before midnight",
+      "note": "Wall St seeks a floor after its 2.9% drop; Senate shutdown vote due before midnight ET",
       "outcome": null,
       "move": null,
       "hit": null
@@ -503,9 +503,9 @@
     {
       "date": "2026-12-11",
       "region": "eu",
-      "edition": "morning",
-      "level": "orange",
-      "note": "Wall St rout to weigh at the open: FTSE futures −0.9%; ECB and BoE decide next Thursday",
+      "edition": "us-preopen",
+      "level": "red",
+      "note": "Broad sell-off: DAX −1.4%, oil at a 4-month low hits energy; ECB and BoE decide Thursday",
       "outcome": null,
       "move": null,
       "hit": null
