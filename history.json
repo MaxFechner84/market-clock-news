@@ -523,9 +523,9 @@
     {
       "date": "2026-12-14",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Oracle results after the close test AI spending; futures up 0.5% after a 3.2% weekly drop",
+      "note": "Oracle results after the close test AI spending; Bristol Myers sinks 8% on a failed trial",
       "outcome": null,
       "move": null,
       "hit": null
@@ -533,9 +533,9 @@
     {
       "date": "2026-12-14",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "ECB and BoE expected to hike Thursday; oil steadies after disputed Hormuz mine claims",
+      "note": "ECB expected to hike Thursday; oil rebounds after Houthi attacks on Saudi targets",
       "outcome": null,
       "move": null,
       "hit": null
