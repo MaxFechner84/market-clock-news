@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-14T17:49:34Z",
+  "updatedAt": "2026-12-14T21:49:33Z",
   "edition": "breaking",
   "regions": {
     "am": {
       "level": "orange",
-      "note": "Oracle results after the close test AI spending; Bristol Myers sinks 8% on a failed trial",
-      "note_fr": "Les résultats d'Oracle ce soir testent les dépenses IA ; Bristol Myers chute de 8 % après un essai raté",
-      "note_es": "Los resultados de Oracle tras el cierre ponen a prueba el gasto en IA; Bristol Myers cae un 8% por un ensayo fallido",
-      "note_de": "Oracle-Zahlen nach Börsenschluss testen KI-Ausgaben; Bristol Myers fällt nach Studienflop um 8%",
-      "note_ru": "Отчёт Oracle после закрытия проверит расходы на ИИ; Bristol Myers падает на 8% после неудачного испытания",
-      "note_zh": "甲骨文盘后财报检验AI支出；百时美施贵宝因试验失败下跌8%",
-      "pulse": "S&P 500 −0.3% · Dow −0.5% · Nasdaq −0.1% · VIX 23.0 · 10-yr 4.86% (Mon 17:00 GMT, Yahoo)",
+      "note": "Oracle beats and rises 4% after hours; the S&P 500 closed 1.15% lower on Monday",
+      "note_fr": "Oracle dépasse les attentes et gagne 4 % après Bourse ; le S&P 500 a clôturé en baisse de 1,15 % lundi",
+      "note_es": "Oracle supera previsiones y sube un 4% fuera de hora; el S&P 500 cerró el lunes con una caída del 1,15%",
+      "note_de": "Oracle übertrifft Erwartungen, nachbörslich +4%; S&P 500 schloss am Montag 1,15% tiefer",
+      "note_ru": "Oracle превзошла прогнозы, +4% после закрытия; S&P 500 в понедельник закрылся снижением на 1,15%",
+      "note_zh": "甲骨文业绩超预期，盘后涨4%；标普500指数周一收跌1.15%",
+      "pulse": "S&P 500 −1.15% · Dow −1.01% · Nasdaq −1.18% · Russell 2000 −0.97% (Mon close, AP)",
       "events": [
         {
           "time": "2026-12-14T13:30:00Z",
@@ -45,22 +45,23 @@
       ],
       "stories": [
         {
-          "title": "Oracle reports after the close today, a key test of AI cloud demand and data-centre spending",
-          "title_fr": "Oracle publie ses résultats ce soir après la clôture, un test clé pour la demande de cloud IA et les data centers",
-          "title_es": "Oracle presenta resultados hoy tras el cierre, una prueba clave para la demanda de nube de IA y los centros de datos",
-          "title_de": "Oracle legt heute nach Börsenschluss Zahlen vor – ein Schlüsseltest für KI-Cloud-Nachfrage und Rechenzentren",
-          "title_ru": "Oracle отчитается сегодня после закрытия — ключевая проверка спроса на облачный ИИ и дата-центры",
-          "title_zh": "甲骨文今日盘后发布财报，是检验AI云需求和数据中心支出的关键",
-          "source": "Yahoo Finance",
+          "title": "Oracle beats forecasts as revenue jumps 38% to $22.1 billion; shares rise about 4% after hours",
+          "title_fr": "Oracle dépasse les attentes avec un chiffre d'affaires en hausse de 38 % à 22,1 Md$ ; l'action gagne environ 4 % après Bourse",
+          "title_es": "Oracle supera las previsiones con ingresos un 38% más altos, 22.100 M$; sus acciones suben cerca de un 4% fuera de hora",
+          "title_de": "Oracle übertrifft Erwartungen: Umsatz steigt um 38% auf $22,1 Mrd.; Aktie nachbörslich rund 4% höher",
+          "title_ru": "Oracle превзошла прогнозы: выручка выросла на 38% до $22,1 млрд; акции после закрытия растут примерно на 4%",
+          "title_zh": "甲骨文业绩超预期，营收增长38%至221亿美元；盘后股价上涨约4%",
+          "source": "Reuters (via Investing.com)",
           "date": "14 Dec",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html",
+          "url": "https://www.investing.com/news/stock-market-news/oracle-forecasts-thirdquarter-revenue-above-estimates-on-ai-cloud-demand-5085878",
           "level": "orange",
-          "why": "Oracle is a big AI spender, so its numbers can sway all tech stocks tomorrow.",
-          "why_fr": "Oracle investit massivement dans l'IA : ses chiffres peuvent faire bouger toute la tech demain.",
-          "why_es": "Oracle gasta mucho en IA, así que sus cifras pueden mover mañana a toda la tecnología.",
-          "why_de": "Oracle investiert stark in KI – seine Zahlen können morgen alle Tech-Werte bewegen.",
-          "why_ru": "Oracle много тратит на ИИ, поэтому его цифры могут завтра сдвинуть весь техсектор.",
-          "why_zh": "甲骨文是AI投入大户，其业绩可能影响明天整个科技板块。"
+          "why": "A strong report from a big AI spender may lift tech stocks after Monday's drop.",
+          "why_fr": "De bons chiffres d'un grand investisseur dans l'IA pourraient soutenir la tech après la baisse de lundi.",
+          "why_es": "Unas buenas cifras de un gran inversor en IA podrían impulsar la tecnología tras la caída del lunes.",
+          "why_de": "Starke Zahlen eines großen KI-Investors könnten Tech-Werte nach dem Minus vom Montag stützen.",
+          "why_ru": "Сильный отчёт крупного инвестора в ИИ может поддержать техсектор после падения в понедельник.",
+          "why_zh": "AI投入大户业绩强劲，可能在周一下跌后提振科技股。",
+          "breaking": true
         },
         {
           "title": "Bristol Myers falls over 8% before the open as its stroke drug with J&J fails a late-stage trial",
