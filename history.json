@@ -496,9 +496,9 @@
       "edition": "us-preopen",
       "level": "red",
       "note": "Wall St seeks a floor after its 2.9% drop; Senate shutdown vote due before midnight ET",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 0.25,
+      "hit": false
     },
     {
       "date": "2026-12-11",
@@ -506,9 +506,9 @@
       "edition": "us-preopen",
       "level": "red",
       "note": "Broad sell-off: DAX −1.4%, oil at a 4-month low hits energy; ECB and BoE decide Thursday",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -0.62,
+      "hit": false
     },
     {
       "date": "2026-12-11",
@@ -516,6 +516,36 @@
       "edition": "morning",
       "level": "red",
       "note": "Asia sinks after Wall St rout: Nikkei −3%, Kospi −4.3%; BoJ expected to hike next week",
+      "outcome": "scored",
+      "move": -2.32,
+      "hit": true
+    },
+    {
+      "date": "2026-12-14",
+      "region": "am",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Oracle results after the close test AI spending; futures up 0.5% after a 3.2% weekly drop",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-14",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "ECB and BoE expected to hike Thursday; oil steadies after disputed Hormuz mine claims",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-14",
+      "region": "as",
+      "edition": "morning",
+      "level": "red",
+      "note": "Nikkei +2.1% on chip rebound and 35-year-high Tankan; BoJ expected to hike Friday",
       "outcome": null,
       "move": null,
       "hit": null
