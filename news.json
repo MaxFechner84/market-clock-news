@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T13:32:44Z",
-  "edition": "us-preopen",
+  "updatedAt": "2026-12-14T17:49:34Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "orange",
@@ -10,7 +10,7 @@
       "note_de": "Oracle-Zahlen nach Börsenschluss testen KI-Ausgaben; Bristol Myers fällt nach Studienflop um 8%",
       "note_ru": "Отчёт Oracle после закрытия проверит расходы на ИИ; Bristol Myers падает на 8% после неудачного испытания",
       "note_zh": "甲骨文盘后财报检验AI支出；百时美施贵宝因试验失败下跌8%",
-      "pulse": "S&P 500 closed +0.3% Fri · S&P 500 futures +0.6%, Nasdaq futures +0.4% (Mon 09:00 GMT, Yahoo) · 10-yr yield 4.88% · VIX 23.0",
+      "pulse": "S&P 500 −0.3% · Dow −0.5% · Nasdaq −0.1% · VIX 23.0 · 10-yr 4.86% (Mon 17:00 GMT, Yahoo)",
       "events": [
         {
           "time": "2026-12-14T13:30:00Z",
@@ -97,6 +97,25 @@
           "why_de": "Eine große Welle verkaufbarer Aktien kann diesen großen KI-Wert belasten.",
           "why_ru": "Большой объём акций, доступных к продаже, может давить на эту крупную ИИ-компанию.",
           "why_zh": "大量股票可供出售，可能压低这只大型AI股。"
+        },
+        {
+          "title": "Boeing falls after GE's fix for a 777X engine seal fails testing, a fresh setback for the delayed jet",
+          "title_fr": "Boeing recule après l'échec aux essais du correctif de GE pour un joint moteur du 777X, nouveau revers pour l'avion",
+          "title_es": "Boeing cae después de que el arreglo de GE para un sello del motor del 777X fracase en las pruebas, nuevo revés",
+          "title_de": "Boeing gibt nach: GEs Lösung für eine Triebwerksdichtung der 777X fällt im Test durch – neuer Rückschlag",
+          "title_ru": "Boeing дешевеет: исправление GE для уплотнения двигателя 777X не прошло испытания — новая неудача",
+          "title_zh": "GE针对777X发动机密封件的修复方案未通过测试，波音股价下跌，该机型再遇挫折",
+          "source": "Yahoo Finance",
+          "date": "14 Dec",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-14-173425426.html",
+          "level": "orange",
+          "why": "A surprise setback for a big US company, and its shares are falling today.",
+          "why_fr": "Un revers surprise pour un grand groupe américain, dont l'action recule aujourd'hui.",
+          "why_es": "Un revés inesperado para una gran empresa de EE. UU., cuyas acciones caen hoy.",
+          "why_de": "Überraschender Rückschlag für einen US-Großkonzern, dessen Aktie heute fällt.",
+          "why_ru": "Неожиданная неудача крупной американской компании, её акции сегодня падают.",
+          "why_zh": "美国大型企业意外受挫，其股价今日下跌。",
+          "breaking": true
         }
       ]
     },
