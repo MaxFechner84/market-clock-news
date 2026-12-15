@@ -546,16 +546,16 @@
       "edition": "morning",
       "level": "red",
       "note": "Nikkei +2.1% on chip rebound and 35-year-high Tankan; BoJ expected to hike Friday",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 1.19,
+      "hit": true
     },
     {
       "date": "2026-12-15",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Futures rebound after Monday's 1.2% drop; PPI at 13:30 UTC; Anthropic lockup ends",
+      "note": "Futures rebound as Oracle eases AI fears after Monday's 1.1% drop; PPI in focus",
       "outcome": null,
       "move": null,
       "hit": null
@@ -563,9 +563,9 @@
     {
       "date": "2026-12-15",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "ECB and Bank of England both expected to hike Thursday; UK jobs data at 07:00 UTC",
+      "note": "ECB and BoE expected to hike Thursday; UK jobless rise and weak ZEW cloud the outlook",
       "outcome": null,
       "move": null,
       "hit": null
