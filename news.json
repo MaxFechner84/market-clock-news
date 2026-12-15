@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T15:55:08Z",
+  "updatedAt": "2026-12-15T19:54:15Z",
   "edition": "breaking",
   "regions": {
     "am": {
@@ -10,7 +10,7 @@
       "note_de": "Kern-PPI über Erwartungen, Fed-Zinserhöhung im Januar bleibt möglich; Oracle dämpft KI-Sorgen",
       "note_ru": "Базовый PPI выше прогнозов, повышение ставки ФРС в январе возможно; Oracle смягчает страхи вокруг ИИ",
       "note_zh": "核心PPI高于预期，美联储1月加息仍有可能；甲骨文缓解AI担忧",
-      "pulse": "S&P 500 closed −1.1% (Mon) · S&P 500 futures +0.6% · Nasdaq futures +0.6% · VIX 23.6 · 10-yr 4.86%",
+      "pulse": "Dow −1.0% · S&P 500 −0.4% · Nasdaq +0.2% · VIX 24.7 · 10-yr 4.86% (Tue late morning)",
       "events": [
         {
           "time": "2026-12-15T13:30:00Z",
@@ -64,6 +64,25 @@
         }
       ],
       "stories": [
+        {
+          "title": "NY Fed's Williams says more rate hikes are likely needed next year, calling AI a lasting inflation driver",
+          "title_fr": "John Williams (Fed de New York) juge probables de nouvelles hausses de taux l'an prochain et voit dans l'IA un moteur durable de l'inflation",
+          "title_es": "Williams (Fed de Nueva York) ve probables más subidas de tipos el próximo año y señala la IA como motor persistente de la inflación",
+          "title_de": "New Yorker Fed-Chef Williams hält weitere Zinserhöhungen im nächsten Jahr für wahrscheinlich und nennt KI einen anhaltenden Inflationstreiber",
+          "title_ru": "Глава ФРБ Нью-Йорка Уильямс считает вероятным дальнейшее повышение ставок в следующем году и называет ИИ устойчивым драйвером инфляции",
+          "title_zh": "纽约联储主席威廉姆斯称明年可能需要进一步加息，并称AI已成为持续推高通胀的因素",
+          "source": "CNBC",
+          "date": "15 Dec",
+          "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+          "level": "orange",
+          "why": "A top Fed voice backs more hikes, but markets already expect them, so it adds pressure, not shock.",
+          "why_fr": "Un pilier de la Fed soutient de nouvelles hausses, déjà anticipées par les marchés : pression, mais pas de choc.",
+          "why_es": "Una voz clave de la Fed respalda más subidas, ya descontadas por el mercado: presión, pero no sorpresa.",
+          "why_de": "Ein wichtiger Fed-Vertreter stützt weitere Erhöhungen, die Märkte erwarten sie schon: Druck, kein Schock.",
+          "why_ru": "Ключевой голос ФРС поддержал новые повышения, но рынок их уже ждёт: давление, а не шок.",
+          "why_zh": "美联储核心人物支持继续加息，但市场已有预期，带来压力而非冲击。",
+          "breaking": true
+        },
         {
           "title": "US producer prices dip 0.1% in November on cheaper gasoline, but core prices rise 0.4%, above forecasts",
           "title_fr": "Les prix à la production américains reculent de 0,1 % en novembre grâce à l'essence, mais le sous-jacent grimpe de 0,4 %, au-delà des prévisions",
