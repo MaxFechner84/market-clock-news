@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-15T13:35:19Z",
-  "edition": "us-preopen",
+  "updatedAt": "2026-12-15T15:55:08Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "orange",
-      "note": "Futures rebound as Oracle eases AI fears after Monday's 1.1% drop; PPI in focus",
-      "note_fr": "Les futures rebondissent, Oracle apaisant les craintes sur l'IA après la baisse de 1,1 % de lundi ; le PPI en ligne de mire",
-      "note_es": "Los futuros rebotan al calmar Oracle los temores sobre la IA tras la caída del 1,1% del lunes; atención al PPI",
-      "note_de": "Futures erholen sich, Oracle dämpft KI-Sorgen nach dem Minus von 1,1% am Montag; Fokus auf PPI",
-      "note_ru": "Фьючерсы отскакивают: Oracle смягчает страхи вокруг ИИ после падения на 1,1% в понедельник; в фокусе PPI",
-      "note_zh": "甲骨文缓解AI担忧，期货在周一下跌1.1%后反弹；关注PPI数据",
+      "note": "Core PPI tops forecasts, keeping a January Fed hike in play; Oracle eases AI fears",
+      "note_fr": "Le PPI sous-jacent dépasse les prévisions, une hausse de la Fed en janvier reste possible ; Oracle rassure sur l'IA",
+      "note_es": "El PPI subyacente supera lo previsto y mantiene una subida de la Fed en enero; Oracle calma los temores sobre la IA",
+      "note_de": "Kern-PPI über Erwartungen, Fed-Zinserhöhung im Januar bleibt möglich; Oracle dämpft KI-Sorgen",
+      "note_ru": "Базовый PPI выше прогнозов, повышение ставки ФРС в январе возможно; Oracle смягчает страхи вокруг ИИ",
+      "note_zh": "核心PPI高于预期，美联储1月加息仍有可能；甲骨文缓解AI担忧",
       "pulse": "S&P 500 closed −1.1% (Mon) · S&P 500 futures +0.6% · Nasdaq futures +0.6% · VIX 23.6 · 10-yr 4.86%",
       "events": [
         {
@@ -64,6 +64,25 @@
         }
       ],
       "stories": [
+        {
+          "title": "US producer prices dip 0.1% in November on cheaper gasoline, but core prices rise 0.4%, above forecasts",
+          "title_fr": "Les prix à la production américains reculent de 0,1 % en novembre grâce à l'essence, mais le sous-jacent grimpe de 0,4 %, au-delà des prévisions",
+          "title_es": "Los precios de producción de EE. UU. bajan un 0,1% en noviembre por la gasolina, pero el subyacente sube un 0,4%, por encima de lo previsto",
+          "title_de": "US-Erzeugerpreise sinken im November dank billigeren Benzins um 0,1%, doch die Kernrate steigt um 0,4% – mehr als erwartet",
+          "title_ru": "Цены производителей в США в ноябре снизились на 0,1% из‑за дешёвого бензина, но базовые выросли на 0,4% — выше прогнозов",
+          "title_zh": "美国11月PPI因汽油降价环比下降0.1%，但核心PPI上涨0.4%，高于预期",
+          "source": "US Bureau of Labor Statistics",
+          "date": "15 Dec",
+          "url": "https://www.bls.gov/news.release/pdf/ppi.pdf",
+          "level": "orange",
+          "why": "Hotter core prices keep a January Fed rate hike in play, but the cheaper headline softens the blow.",
+          "why_fr": "Un sous-jacent plus chaud laisse ouverte une hausse des taux de la Fed en janvier, mais la baisse globale amortit le choc.",
+          "why_es": "Un subyacente más caliente mantiene viva una subida de tipos de la Fed en enero, aunque la caída general suaviza el golpe.",
+          "why_de": "Die höhere Kernrate hält eine Fed-Zinserhöhung im Januar im Spiel, der Rückgang insgesamt mildert den Effekt.",
+          "why_ru": "Ускорение базовых цен сохраняет шанс повышения ставки ФРС в январе, но снижение общего индекса смягчает удар.",
+          "why_zh": "核心通胀偏热令美联储1月加息仍有可能，但整体PPI下降缓和了冲击。",
+          "breaking": true
+        },
         {
           "title": "Oracle rises about 2.6% before the open on an upbeat forecast and $42 billion in new contracts",
           "title_fr": "Oracle gagne environ 2,6 % avant l'ouverture grâce à des prévisions solides et 42 milliards de dollars de nouveaux contrats",
