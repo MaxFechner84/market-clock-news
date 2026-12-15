@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-15T19:54:15Z",
+  "updatedAt": "2026-12-15T21:49:40Z",
   "edition": "breaking",
   "regions": {
     "am": {
-      "level": "orange",
-      "note": "Core PPI tops forecasts, keeping a January Fed hike in play; Oracle eases AI fears",
-      "note_fr": "Le PPI sous-jacent dépasse les prévisions, une hausse de la Fed en janvier reste possible ; Oracle rassure sur l'IA",
-      "note_es": "El PPI subyacente supera lo previsto y mantiene una subida de la Fed en enero; Oracle calma los temores sobre la IA",
-      "note_de": "Kern-PPI über Erwartungen, Fed-Zinserhöhung im Januar bleibt möglich; Oracle dämpft KI-Sorgen",
-      "note_ru": "Базовый PPI выше прогнозов, повышение ставки ФРС в январе возможно; Oracle смягчает страхи вокруг ИИ",
-      "note_zh": "核心PPI高于预期，美联储1月加息仍有可能；甲骨文缓解AI担忧",
-      "pulse": "Dow −1.0% · S&P 500 −0.4% · Nasdaq +0.2% · VIX 24.7 · 10-yr 4.86% (Tue late morning)",
+      "level": "red",
+      "note": "Dow erases its 2026 gain, S&P 500 −1.3% on rate-hike and AI fears; retail sales Wed",
+      "note_fr": "Le Dow efface sa hausse de 2026, S&P 500 −1,3 % sur les craintes de taux et d'IA ; ventes au détail mercredi",
+      "note_es": "El Dow borra su avance de 2026 y el S&P 500 cae 1,3% por tipos e IA; ventas minoristas el miércoles",
+      "note_de": "Dow tilgt Plus für 2026, S&P 500 −1,3% wegen Zins- und KI-Sorgen; Einzelhandelsumsätze am Mittwoch",
+      "note_ru": "Dow стёр рост 2026 года, S&P 500 −1,3% на страхах ставок и ИИ; в среду — розничные продажи",
+      "note_zh": "道指抹去2026年涨幅，标普500因加息与AI担忧跌1.3%；周三公布零售销售",
+      "pulse": "Dow −1.6% · S&P 500 −1.3% · Nasdaq −0.9% · Russell 2000 −1.3% · VIX 25.3 · 10-yr 4.84% (Tue close)",
       "events": [
         {
           "time": "2026-12-15T13:30:00Z",
@@ -64,6 +64,25 @@
         }
       ],
       "stories": [
+        {
+          "title": "Dow sinks 1.6% and wipes out its 2026 gain; S&P 500 falls 1.3% as Nvidia hits its lowest since May 2025",
+          "title_fr": "Le Dow Jones chute de 1,6 % et efface sa hausse de 2026 ; le S&P 500 perd 1,3 %, Nvidia au plus bas depuis mai 2025",
+          "title_es": "El Dow cae un 1,6% y borra su avance de 2026; el S&P 500 pierde un 1,3% y Nvidia toca su mínimo desde mayo de 2025",
+          "title_de": "Dow fällt um 1,6% und tilgt sein Plus für 2026; S&P 500 verliert 1,3%, Nvidia auf tiefstem Stand seit Mai 2025",
+          "title_ru": "Dow упал на 1,6% и стёр весь рост 2026 года; S&P 500 −1,3%, Nvidia на минимуме с мая 2025 года",
+          "title_zh": "道指下跌1.6%，抹去2026年全部涨幅；标普500指数跌1.3%，英伟达跌至2025年5月以来最低",
+          "source": "Yahoo Finance",
+          "date": "15 Dec",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html",
+          "level": "red",
+          "why": "A broad, sharp drop on rate-hike and AI fears; it sets a weak tone for Asia and tomorrow.",
+          "why_fr": "Une baisse large et brutale sur fond de craintes de hausse des taux et d'IA : ton fragile pour l'Asie et demain.",
+          "why_es": "Una caída amplia y brusca por temor a subidas de tipos y a la IA: tono débil para Asia y para mañana.",
+          "why_de": "Breiter, kräftiger Rückgang aus Sorge vor Zinserhöhungen und KI: schwache Vorgaben für Asien und morgen.",
+          "why_ru": "Широкое резкое падение на страхах повышения ставок и вокруг ИИ задаёт слабый тон для Азии и завтрашних торгов.",
+          "why_zh": "受加息和AI担忧影响全面大跌，为亚洲市场和明日交易定下疲弱基调。",
+          "breaking": true
+        },
         {
           "title": "NY Fed's Williams says more rate hikes are likely needed next year, calling AI a lasting inflation driver",
           "title_fr": "John Williams (Fed de New York) juge probables de nouvelles hausses de taux l'an prochain et voit dans l'IA un moteur durable de l'inflation",
@@ -137,24 +156,6 @@
           "why_de": "Eine Erholung läuft, doch Inflationsdaten könnten Wetten auf weitere Fed-Zinserhöhungen neu befeuern.",
           "why_ru": "Идёт отскок, но данные об инфляции могут оживить ставки на новые повышения ставки ФРС.",
           "why_zh": "市场正在反弹，但通胀数据可能重新点燃对美联储进一步加息的押注。"
-        },
-        {
-          "title": "Nvidia fell 3.1% on Monday, the S&P 500's biggest drag, amid worries over export controls",
-          "title_fr": "Nvidia a chuté de 3,1 % lundi, plus gros frein du S&P 500, sur fond d'inquiétudes liées aux contrôles à l'exportation",
-          "title_es": "Nvidia cayó un 3,1% el lunes, el mayor lastre del S&P 500, por la preocupación por los controles a la exportación",
-          "title_de": "Nvidia fiel am Montag um 3,1% und belastete den S&P 500 am stärksten – Sorgen um Exportkontrollen",
-          "title_ru": "Nvidia в понедельник подешевела на 3,1%, сильнее всех потянув вниз S&P 500, на фоне опасений из‑за экспортного контроля",
-          "title_zh": "英伟达周一下跌3.1%，成为标普500最大拖累，市场担忧出口管制",
-          "source": "Investing.com (via Yahoo Finance)",
-          "date": "15 Dec",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-fall-fresh-ai-084316303.html",
-          "level": "orange",
-          "why": "Nvidia is one of the largest US stocks, so its swings move the whole index.",
-          "why_fr": "Nvidia est l'une des plus grosses capitalisations américaines : ses variations font bouger tout l'indice.",
-          "why_es": "Nvidia es una de las mayores empresas de EE. UU., así que sus vaivenes mueven todo el índice.",
-          "why_de": "Nvidia gehört zu den größten US-Werten – ihre Schwankungen bewegen den ganzen Index.",
-          "why_ru": "Nvidia — одна из крупнейших компаний США, её колебания двигают весь индекс.",
-          "why_zh": "英伟达是美国市值最大的股票之一，其波动会带动整个指数。"
         }
       ]
     },
