@@ -526,9 +526,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Oracle results after the close test AI spending; Bristol Myers sinks 8% on a failed trial",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -1.11,
+      "hit": true
     },
     {
       "date": "2026-12-14",
@@ -536,9 +536,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "ECB expected to hike Thursday; oil rebounds after Houthi attacks on Saudi targets",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -0.34,
+      "hit": false
     },
     {
       "date": "2026-12-14",
@@ -546,6 +546,36 @@
       "edition": "morning",
       "level": "red",
       "note": "Nikkei +2.1% on chip rebound and 35-year-high Tankan; BoJ expected to hike Friday",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-15",
+      "region": "am",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Futures rebound after Monday's 1.2% drop; PPI at 13:30 UTC; Anthropic lockup ends",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-15",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "ECB and Bank of England both expected to hike Thursday; UK jobs data at 07:00 UTC",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-15",
+      "region": "as",
+      "edition": "morning",
+      "level": "red",
+      "note": "Kospi sinks 4.3% as AI worries hit chipmakers; Trump–Xi dinner Tuesday; BoJ Friday",
       "outcome": null,
       "move": null,
       "hit": null
