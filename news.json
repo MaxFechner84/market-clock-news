@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T13:20:16Z",
-  "edition": "us-preopen",
+  "updatedAt": "2026-12-16T15:49:27Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "orange",
@@ -64,6 +64,25 @@
         }
       ],
       "stories": [
+        {
+          "title": "US business growth slows to a nine-month low in December as factory output shrinks (flash PMI 51.3)",
+          "title_fr": "La croissance de l'activité américaine ralentit à un plus bas de neuf mois en décembre, la production industrielle recule (PMI flash 51,3)",
+          "title_es": "El crecimiento de la actividad en EE. UU. se frena a mínimos de nueve meses en diciembre y la producción fabril cae (PMI preliminar 51,3)",
+          "title_de": "US-Wirtschaftswachstum fällt im Dezember auf Neunmonatstief, Industrieproduktion schrumpft (Einkaufsmanagerindex 51,3)",
+          "title_ru": "Рост деловой активности в США в декабре замедлился до минимума за девять месяцев, выпуск на заводах сократился (предв. PMI 51,3)",
+          "title_zh": "美国12月商业活动增速放缓至九个月低点，工厂产出萎缩（PMI初值51.3）",
+          "source": "Reuters (via Yahoo Finance)",
+          "date": "16 Dec",
+          "url": "https://finance.yahoo.com/economy/articles/us-business-activity-slows-sharply-144922782.html",
+          "level": "orange",
+          "why": "A sharp US slowdown can shift rate bets and stocks today, while price pressures stay high.",
+          "why_fr": "Un net ralentissement américain peut faire bouger dès aujourd'hui les paris sur les taux et les actions, alors que les prix restent élevés.",
+          "why_es": "Un frenazo claro en EE. UU. puede mover hoy las apuestas sobre tipos y las bolsas, mientras los precios siguen altos.",
+          "why_de": "Eine deutliche US-Abkühlung kann heute Zinserwartungen und Aktien bewegen, während der Preisdruck hoch bleibt.",
+          "why_ru": "Резкое замедление в США может уже сегодня сдвинуть ожидания по ставкам и акции, а ценовое давление остаётся высоким.",
+          "why_zh": "美国经济明显放缓可能今日改变利率预期并影响股市，而价格压力依然高企。",
+          "breaking": true
+        },
         {
           "title": "Trump says he backed Nvidia's Huang to avoid a 'depression'; Nvidia rises about 1.5% before the open",
           "source": "Yahoo Finance",
@@ -135,24 +154,6 @@
           "why_ru": "Два дня широких потерь подряд говорят о нервозности, поэтому сегодня вероятны новые колебания.",
           "title_zh": "标普500指数下跌1.3%，连续第二日走低；道指下跌786点至47,713点",
           "why_zh": "连续两天普跌显示市场紧张，今日可能继续大幅波动。"
-        },
-        {
-          "title": "Oracle jumps 9.9% after beating forecasts, a rare bright spot as other AI stocks fall",
-          "source": "AP (via News4Jax)",
-          "date": "16 Dec",
-          "url": "https://www.news4jax.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/",
-          "level": "green",
-          "why": "The results are already out and priced in, so they matter little for today.",
-          "title_fr": "Oracle bondit de 9,9 % après des résultats meilleurs que prévu, rare éclaircie parmi les valeurs de l'IA",
-          "why_fr": "Les résultats sont déjà publiés et intégrés dans les cours : peu d'effet attendu aujourd'hui.",
-          "title_es": "Oracle sube un 9,9 % tras batir previsiones, un raro punto positivo mientras caen otros valores de IA",
-          "why_es": "Los resultados ya se conocen y están descontados, así que importan poco hoy.",
-          "title_de": "Oracle springt nach besser als erwarteten Zahlen um 9,9 % – seltener Lichtblick unter KI-Werten",
-          "why_de": "Die Zahlen sind bereits bekannt und eingepreist, für heute zählen sie wenig.",
-          "title_ru": "Oracle подскочила на 9,9% после результатов лучше прогнозов — редкое светлое пятно среди ИИ-бумаг",
-          "why_ru": "Результаты уже опубликованы и учтены в ценах, поэтому сегодня они мало что значат.",
-          "title_zh": "甲骨文业绩超预期，股价大涨9.9%，成为AI股下跌中的少有亮点",
-          "why_zh": "业绩已公布并被市场消化，对今日影响不大。"
         }
       ]
     },
