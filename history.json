@@ -583,9 +583,9 @@
     {
       "date": "2026-12-16",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Wall St on edge after 1.3% drop; US retail sales and PMIs due, Micron Thursday",
+      "note": "Futures rebound on chips after 1.3% drop; retail sales and PMIs today, Micron Thursday",
       "outcome": null,
       "move": null,
       "hit": null
@@ -593,9 +593,9 @@
     {
       "date": "2026-12-16",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Futures point lower after 4-day slide; UK CPI today, BoE and ECB decide Thursday",
+      "note": "Stocks at three-week low on weak PMIs; BoE and ECB expected to raise rates Thursday",
       "outcome": null,
       "move": null,
       "hit": null
