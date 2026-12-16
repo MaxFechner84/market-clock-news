@@ -556,9 +556,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Futures rebound as Oracle eases AI fears after Monday's 1.1% drop; PPI in focus",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -1.27,
+      "hit": true
     },
     {
       "date": "2026-12-15",
@@ -566,9 +566,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "ECB and BoE expected to hike Thursday; UK jobless rise and weak ZEW cloud the outlook",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -1.41,
+      "hit": true
     },
     {
       "date": "2026-12-15",
@@ -576,6 +576,36 @@
       "edition": "morning",
       "level": "red",
       "note": "Kospi sinks 4.3% as AI worries hit chipmakers; Trump–Xi dinner Tuesday; BoJ Friday",
+      "outcome": "scored",
+      "move": -0.87,
+      "hit": false
+    },
+    {
+      "date": "2026-12-16",
+      "region": "am",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Wall St on edge after 1.3% drop; US retail sales and PMIs due, Micron Thursday",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-16",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Futures point lower after 4-day slide; UK CPI today, BoE and ECB decide Thursday",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-16",
+      "region": "as",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Asia swings: early slide to April lows, Tokyo recovers; BoJ expected to hike Friday",
       "outcome": null,
       "move": null,
       "hit": null
