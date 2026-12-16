@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T06:50:44Z",
-  "edition": "morning",
+  "updatedAt": "2026-12-16T09:49:44Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "orange",
@@ -140,13 +140,13 @@
     },
     "eu": {
       "level": "orange",
-      "note": "Futures point lower after 4-day slide; UK CPI today, BoE and ECB decide Thursday",
-      "note_fr": "Les contrats à terme annoncent une baisse après 4 séances de repli ; inflation britannique aujourd'hui, BoE et BCE jeudi",
-      "note_es": "Los futuros apuntan a la baja tras 4 días de caídas; IPC británico hoy, BoE y BCE el jueves",
-      "note_de": "Futures deuten nach 4 Verlusttagen tiefer; UK-Inflation heute, BoE und EZB am Donnerstag",
-      "note_ru": "Фьючерсы указывают на снижение после 4 дней падения; сегодня инфляция в Британии, в четверг — БА и ЕЦБ",
-      "note_zh": "连跌四日后期指指向低开；今日公布英国CPI，英国央行和欧洲央行周四议息",
-      "pulse": "STOXX 600 −1.2% · DAX −0.9% · CAC 40 −1.1% · FTSE 100 −1.4% (Tue close) · Euro Stoxx 50 futures −1.2% · DAX futures −1.3% (overnight)",
+      "note": "Weak German PMI and UK inflation at 3.6%; BoE and ECB decide rates Thursday",
+      "note_fr": "PMI allemand décevant et inflation britannique à 3,6 % ; la BoE et la BCE décident jeudi",
+      "note_es": "PMI alemán flojo e inflación británica del 3,6 %; el BoE y el BCE deciden el jueves",
+      "note_de": "Schwacher deutscher PMI, UK-Inflation bei 3,6 %; BoE und EZB entscheiden am Donnerstag",
+      "note_ru": "Слабый PMI Германии и инфляция в Британии 3,6%; в четверг решения БА и ЕЦБ",
+      "note_zh": "德国PMI疲弱、英国通胀3.6%；英国央行和欧洲央行周四议息",
+      "pulse": "STOXX 600 −0.5% (Wed 08:36 GMT, 5th straight daily drop) · £ slightly weaker after UK CPI",
       "events": [
         {
           "time": "2026-12-16T07:00:00Z",
@@ -200,6 +200,44 @@
         }
       ],
       "stories": [
+        {
+          "title": "German business growth slows sharply in December: flash PMI 53.1 vs 55.4 expected, down from 55.9",
+          "title_fr": "La croissance du secteur privé allemand ralentit nettement en décembre : PMI flash à 53,1, contre 55,4 attendu et 55,9 auparavant",
+          "title_es": "El crecimiento empresarial alemán se frena con fuerza en diciembre: PMI preliminar de 53,1 frente a 55,4 esperado y 55,9 previo",
+          "title_de": "Deutsches Wachstum bremst im Dezember deutlich ab: Flash-PMI bei 53,1 statt erwarteter 55,4, nach 55,9",
+          "title_ru": "Рост деловой активности в Германии в декабре резко замедлился: предварительный PMI 53,1 против ожидавшихся 55,4 и прежних 55,9",
+          "title_zh": "德国12月商业活动增长明显放缓：PMI初值53.1，预期55.4，前值55.9",
+          "source": "Reuters (via Investing.com)",
+          "date": "16 Dec",
+          "url": "https://www.investing.com/news/economic-indicators/german-business-activity-growth-slows-in-december-pmi-shows-5089201",
+          "level": "orange",
+          "why": "Europe's biggest economy cooling faster than expected can weigh on European shares.",
+          "why_fr": "La première économie européenne ralentit plus que prévu, ce qui peut peser sur les actions européennes.",
+          "why_es": "Que la mayor economía europea se enfríe más de lo previsto puede lastrar a las bolsas europeas.",
+          "why_de": "Kühlt Europas größte Volkswirtschaft stärker ab als erwartet, kann das Europas Aktien belasten.",
+          "why_ru": "Неожиданно сильное охлаждение крупнейшей экономики Европы может давить на европейские акции.",
+          "why_zh": "欧洲最大经济体降温快于预期，可能拖累欧洲股市。",
+          "breaking": true
+        },
+        {
+          "title": "UK inflation unexpectedly holds at 3.6% in November (3.7% expected), a day before the BoE rate decision",
+          "title_fr": "L'inflation britannique reste contre toute attente à 3,6 % en novembre (3,7 % attendu), à la veille de la décision de la BoE",
+          "title_es": "La inflación británica se mantiene inesperadamente en el 3,6 % en noviembre (3,7 % previsto), un día antes de la decisión del BoE",
+          "title_de": "UK-Inflation verharrt im November überraschend bei 3,6 % (erwartet 3,7 %) – einen Tag vor dem BoE-Zinsentscheid",
+          "title_ru": "Инфляция в Великобритании в ноябре неожиданно осталась на уровне 3,6% (ожидалось 3,7%) — за день до решения Банка Англии",
+          "title_zh": "英国11月通胀意外持稳于3.6%（预期3.7%），英国央行明日公布利率决议",
+          "source": "Reuters (via Yahoo Finance)",
+          "date": "16 Dec",
+          "url": "https://finance.yahoo.com/economy/policy/articles/uk-inflation-unexpectedly-holds-3-070557556.html",
+          "level": "orange",
+          "why": "Softer inflation may temper future BoE rate rises, moving the pound and UK shares.",
+          "why_fr": "Une inflation plus modérée pourrait freiner les hausses de taux de la BoE, faisant bouger la livre et les actions.",
+          "why_es": "Una inflación más suave puede moderar las subidas del BoE y mover la libra y las bolsas británicas.",
+          "why_de": "Schwächere Inflation könnte künftige BoE-Zinserhöhungen bremsen und Pfund sowie UK-Aktien bewegen.",
+          "why_ru": "Более мягкая инфляция может сдержать будущие повышения ставки БА, что повлияет на фунт и акции.",
+          "why_zh": "通胀放缓或令英国央行未来加息步伐放缓，影响英镑和英国股市。",
+          "breaking": true
+        },
         {
           "title": "STOXX 600 falls 1.2% to a near three-week low as banks drop 2.6% to a six-month low",
           "source": "Reuters (via Devdiscourse)",
