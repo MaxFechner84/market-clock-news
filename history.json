@@ -613,9 +613,9 @@
     {
       "date": "2026-12-17",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Chips lead after S&P's best day in weeks; Micron results tonight, Lutnick Nvidia hearing",
+      "note": "Futures up over 1% on chip rebound; Micron and Nike report tonight, Lutnick hearing",
       "outcome": null,
       "move": null,
       "hit": null
@@ -623,9 +623,9 @@
     {
       "date": "2026-12-17",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "red",
-      "note": "BoE and ECB decide today, both expected to hike; the BoE vote is seen as close",
+      "note": "BoE surprise hold at 4% (5–4 vote); ECB hike to 2.75% expected, Lagarde's tone in focus",
       "outcome": null,
       "move": null,
       "hit": null
