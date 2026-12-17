@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-17T19:49:31Z",
+  "updatedAt": "2026-12-17T21:49:49Z",
   "edition": "breaking",
   "regions": {
     "am": {
       "level": "red",
-      "note": "S&P 500 up 2% as Nvidia leads chip rally; Micron and Nike report after the close",
-      "note_fr": "Le S&P 500 gagne 2 % porté par Nvidia ; Micron et Nike publient après la clôture",
-      "note_es": "El S&P 500 sube un 2 % impulsado por Nvidia; Micron y Nike publican tras el cierre",
-      "note_de": "S&P 500 steigt 2 % dank Nvidia-Rally; Micron und Nike berichten nach Börsenschluss",
-      "note_ru": "S&P 500 растёт на 2% на ралли Nvidia; Micron и Nike отчитаются после закрытия",
-      "note_zh": "英伟达领涨芯片股，标普500指数上涨2%；美光和耐克收盘后公布财报",
-      "pulse": "S&P 500 +2.1% · Nasdaq +2.8% · Dow +1.4% · Nvidia +7.8% (Thu, ~10:30 ET)",
+      "note": "S&P 500 +3.2%, best day since Nov 23; Micron slips after hours despite record quarter",
+      "note_fr": "S&P 500 +3,2 %, meilleure séance depuis le 23 nov. ; Micron recule après la clôture",
+      "note_es": "S&P 500 +3,2%, mejor sesión desde el 23 nov.; Micron cae tras el cierre pese al récord",
+      "note_de": "S&P 500 +3,2 %, bester Tag seit 23. Nov.; Micron nachbörslich trotz Rekord schwächer",
+      "note_ru": "S&P 500 +3,2%, лучший день с 23 нояб.; Micron дешевеет после закрытия, несмотря на рекорд",
+      "note_zh": "标普500涨3.2%，创11月23日以来最佳单日；美光虽业绩创纪录盘后仍下跌",
+      "pulse": "S&P 500 +3.2% · Nasdaq 100 +4.4% · Dow +2.2% · US 10y 4.99% · Micron −4% after hours (Thu close)",
       "events": [
         {
           "time": "2026-12-17T11:40:00Z",
@@ -64,6 +64,25 @@
         }
       ],
       "stories": [
+        {
+          "title": "Micron slips about 4% after hours despite a record $63.6bn quarter and a forecast just above estimates",
+          "title_fr": "Micron recule d'environ 4 % après la clôture malgré un trimestre record de 63,6 Md$ et des prévisions à peine supérieures aux attentes",
+          "title_es": "Micron cae cerca de un 4% tras el cierre pese a un trimestre récord de 63.600 M$ y una previsión apenas superior a lo esperado",
+          "title_de": "Micron fällt nachbörslich rund 4 % trotz Rekordquartal von 63,6 Mrd. $ und einer Prognose knapp über den Erwartungen",
+          "title_ru": "Акции Micron падают примерно на 4% после закрытия, несмотря на рекордный квартал в $63,6 млрд и прогноз чуть выше ожиданий",
+          "title_zh": "美光盘后下跌约4%，尽管季度营收创纪录达636亿美元且指引略高于预期",
+          "source": "Yahoo Finance",
+          "date": "17 Dec",
+          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
+          "level": "orange",
+          "why": "An AI-chip bellwether falling after a beat can weigh on tech at Friday's open.",
+          "why_fr": "Un baromètre des puces IA qui recule malgré de bons résultats peut peser sur la tech à l'ouverture vendredi.",
+          "why_es": "Que un referente de chips de IA caiga tras batir previsiones puede lastrar a la tecnología en la apertura del viernes.",
+          "why_de": "Fällt ein KI-Chip-Taktgeber trotz Zahlen über Plan, kann das Tech-Werte zum Start am Freitag belasten.",
+          "why_ru": "Падение лидера рынка ИИ-чипов после сильного отчёта может давить на техсектор на открытии в пятницу.",
+          "why_zh": "AI芯片风向标在业绩超预期后仍下跌，可能拖累周五开盘的科技股。",
+          "breaking": true
+        },
         {
           "title": "US futures gain as chip stocks extend Wall Street's best rally in weeks",
           "source": "AP (via The Daily Reflector)",
