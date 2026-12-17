@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-17T13:29:08Z",
-  "edition": "us-preopen",
+  "updatedAt": "2026-12-17T15:54:32Z",
+  "edition": "breaking",
   "regions": {
     "am": {
-      "level": "orange",
-      "note": "Futures up over 1% on chip rebound; Micron and Nike report tonight, Lutnick hearing",
-      "note_fr": "Contrats à terme en hausse de plus de 1 % grâce aux puces ; Micron et Nike ce soir, audition de Lutnick",
-      "note_es": "Futuros suben más de un 1 % por los chips; Micron y Nike publican esta noche, comparecencia de Lutnick",
-      "note_de": "Futures über 1 % im Plus dank Chipwerten; Micron und Nike heute Abend, Lutnick-Anhörung",
-      "note_ru": "Фьючерсы растут более чем на 1% на отскоке чипов; вечером Micron и Nike, слушания Латника",
-      "note_zh": "芯片股反弹带动期货涨逾1%；美光和耐克今晚发布业绩，卢特尼克出席听证",
-      "pulse": "S&P 500 closed +1.2% Wed · S&P 500 futures +1.2% · Nasdaq 100 futures +1.9% · Brent $88.4 (+2.5%)",
+      "level": "red",
+      "note": "S&P 500 up 2% as Nvidia leads chip rally; Micron and Nike report after the close",
+      "note_fr": "Le S&P 500 gagne 2 % porté par Nvidia ; Micron et Nike publient après la clôture",
+      "note_es": "El S&P 500 sube un 2 % impulsado por Nvidia; Micron y Nike publican tras el cierre",
+      "note_de": "S&P 500 steigt 2 % dank Nvidia-Rally; Micron und Nike berichten nach Börsenschluss",
+      "note_ru": "S&P 500 растёт на 2% на ралли Nvidia; Micron и Nike отчитаются после закрытия",
+      "note_zh": "英伟达领涨芯片股，标普500指数上涨2%；美光和耐克收盘后公布财报",
+      "pulse": "S&P 500 +2.1% · Nasdaq +2.8% · Dow +1.4% · Nvidia +7.8% (Thu, ~10:30 ET)",
       "events": [
         {
           "time": "2026-12-17T11:40:00Z",
