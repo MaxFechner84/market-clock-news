@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:54:32Z",
+  "updatedAt": "2026-12-17T19:49:31Z",
   "edition": "breaking",
   "regions": {
     "am": {
@@ -280,6 +280,25 @@
         }
       ],
       "stories": [
+        {
+          "title": "Oil jumps more than 3% after Iran hits at least eight tankers in a day across the Middle East",
+          "title_fr": "Le pétrole bondit de plus de 3 % après des frappes iraniennes sur au moins huit pétroliers en une journée au Moyen-Orient",
+          "title_es": "El petróleo sube más de un 3 % después de que Irán atacara al menos ocho petroleros en un solo día en Oriente Medio",
+          "title_de": "Ölpreis steigt um mehr als 3 %, nachdem der Iran im Nahen Osten an einem Tag mindestens acht Tanker angegriffen hat",
+          "title_ru": "Нефть подорожала более чем на 3% после того, как Иран за один день атаковал на Ближнем Востоке не менее восьми танкеров",
+          "title_zh": "伊朗一天内在中东袭击至少八艘油轮，油价上涨逾3%",
+          "source": "Reuters",
+          "date": "17 Dec",
+          "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414",
+          "level": "orange",
+          "why": "Costlier oil hurts big Asian importers like Japan, Korea and India, but such attacks are not new.",
+          "why_fr": "Un pétrole plus cher pèse sur les grands importateurs asiatiques (Japon, Corée, Inde), mais ces attaques ne sont pas nouvelles.",
+          "why_es": "Un crudo más caro perjudica a grandes importadores asiáticos como Japón, Corea o India, aunque estos ataques no son nuevos.",
+          "why_de": "Teureres Öl belastet große asiatische Importeure wie Japan, Korea und Indien – solche Angriffe sind aber nicht neu.",
+          "why_ru": "Дорогая нефть бьёт по крупным импортёрам в Азии — Японии, Корее и Индии, но такие атаки уже не новость.",
+          "why_zh": "油价上涨将打压日本、韩国和印度等亚洲主要石油进口国，但此类袭击并非首次。",
+          "breaking": true
+        },
         {
           "title": "Nikkei jumps 2.7% and Taiwan 3.8% as SoftBank and chipmakers track Wall Street's tech rebound",
           "source": "AP",
