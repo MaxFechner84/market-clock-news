@@ -586,9 +586,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Futures rebound on chips after 1.3% drop; retail sales and PMIs today, Micron Thursday",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 1.1,
+      "hit": true
     },
     {
       "date": "2026-12-16",
@@ -596,9 +596,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Stocks at three-week low on weak PMIs; BoE and ECB expected to raise rates Thursday",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -0.78,
+      "hit": true
     },
     {
       "date": "2026-12-16",
@@ -606,6 +606,36 @@
       "edition": "morning",
       "level": "orange",
       "note": "Asia swings: early slide to April lows, Tokyo recovers; BoJ expected to hike Friday",
+      "outcome": "scored",
+      "move": -0.54,
+      "hit": true
+    },
+    {
+      "date": "2026-12-17",
+      "region": "am",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Chips lead after S&P's best day in weeks; Micron results tonight, Lutnick Nvidia hearing",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-17",
+      "region": "eu",
+      "edition": "morning",
+      "level": "red",
+      "note": "BoE and ECB decide today, both expected to hike; the BoE vote is seen as close",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-17",
+      "region": "as",
+      "edition": "morning",
+      "level": "red",
+      "note": "Nikkei +2.7% on chip rebound; Japan CPI tonight, BoJ expected to hike to 1.5% Friday",
       "outcome": null,
       "move": null,
       "hit": null
