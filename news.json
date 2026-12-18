@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-18T13:25:15Z",
-  "edition": "us-preopen",
+  "updatedAt": "2026-12-18T17:49:19Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "orange",
-      "note": "Micron and Nike slip before the bell; triple-witching expiry may make trading choppy",
-      "note_fr": "Micron et Nike reculent avant l'ouverture ; les « trois sorcières » peuvent agiter la séance",
-      "note_es": "Micron y Nike caen antes de la apertura; el triple vencimiento puede agitar la sesión",
-      "note_de": "Micron und Nike vorbörslich schwächer; großer Verfallstag kann für Schwankungen sorgen",
-      "note_ru": "Micron и Nike дешевеют до открытия; «тройной ведьмин день» может усилить колебания",
-      "note_zh": "美光和耐克盘前下跌；季度“三巫日”到期或加剧波动",
-      "pulse": "S&P 500 closed +3.2% Thu · S&P 500 futures −0.1% · Nasdaq 100 futures −0.3% · VIX 21.0 · US 10y 4.97%",
+      "note": "US stocks rally a third day, up about 1.4%, as earnings beat; Micron slides",
+      "note_fr": "Wall Street gagne ~1,4 %, 3e séance de hausse grâce aux résultats ; Micron chute",
+      "note_es": "Wall Street sube ~1,4 %, tercera sesión al alza por los resultados; Micron se hunde",
+      "note_de": "US-Börsen steigen den 3. Tag, rund +1,4 % dank guter Zahlen; Micron bricht ein",
+      "note_ru": "Рынок США растёт третий день, около +1,4% на сильной отчётности; Micron падает",
+      "note_zh": "美股连涨三日，财报超预期推动涨约1.4%；美光大跌",
+      "pulse": "S&P 500 +1.4% · Dow +1.6% · Nasdaq +1.3% (11:30 ET) · Micron −8.7% · US 10y 4.98%",
       "events": [
         {
           "time": "2026-12-18T15:00:00Z",
@@ -24,6 +24,25 @@
         }
       ],
       "stories": [
+        {
+          "title": "US stocks rally for a third day as Carnival jumps on strong bookings, shrugging off Micron's near-10% slide",
+          "title_fr": "Wall Street progresse pour la troisième séance d'affilée, portée par Carnival et ses réservations solides, malgré la chute de près de 10 % de Micron",
+          "title_es": "Wall Street sube por tercera sesión seguida gracias a Carnival y sus sólidas reservas, pese al desplome de casi un 10 % de Micron",
+          "title_de": "US-Börsen legen den dritten Tag in Folge zu, Carnival springt dank starker Buchungen – trotz Microns Minus von fast 10 %",
+          "title_ru": "Фондовый рынок США растёт третий день подряд: Carnival взлетает на сильных бронированиях, несмотря на падение Micron почти на 10%",
+          "title_zh": "美股连续第三天上涨，嘉年华邮轮凭强劲预订大涨，抵消美光近10%的跌幅",
+          "source": "AP (via BNN Bloomberg)",
+          "date": "18 Dec",
+          "url": "https://bnnbloomberg.ca/markets/2026/12/18/us-futures-mostly-lower-as-ai-related-stocks-slip",
+          "level": "orange",
+          "why": "The whole US market turned up after futures pointed lower, a sizeable move before the weekend.",
+          "why_fr": "Tout le marché américain s'est redressé malgré des contrats à terme en baisse, un net mouvement avant le week-end.",
+          "why_es": "Todo el mercado de EE. UU. subió pese a unos futuros a la baja, un movimiento notable antes del fin de semana.",
+          "why_de": "Der gesamte US-Markt drehte trotz schwächerer Futures ins Plus – eine deutliche Bewegung vor dem Wochenende.",
+          "why_ru": "Весь рынок США пошёл вверх, хотя фьючерсы указывали на снижение, — заметное движение перед выходными.",
+          "why_zh": "尽管期货此前走低，美股大盘仍转涨，周末前波动明显。",
+          "breaking": true
+        },
         {
           "title": "Micron falls about 5% before the bell as it flags US export curbs and weaker demand in China",
           "title_fr": "Micron recule d'environ 5 % avant l'ouverture, citant les restrictions américaines à l'export et une demande chinoise plus faible",
@@ -78,7 +97,8 @@
           "why_ru": "Вчерашний рост уже учтён в ценах; вопрос в том, удержится ли он сегодня.",
           "why_zh": "昨日涨势已反映在价格中，今天关键在于能否守住。"
         }
-      ]
+      ],
+      "updatedAt": "2026-12-18T17:49:19Z"
     },
     "eu": {
       "level": "orange",
