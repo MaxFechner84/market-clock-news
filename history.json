@@ -643,9 +643,9 @@
     {
       "date": "2026-12-18",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Micron slide pulls Nasdaq futures down 1.1% after Thursday's 3.2% S&P 500 jump",
+      "note": "Micron and Nike slip before the bell; triple-witching expiry may make trading choppy",
       "outcome": null,
       "move": null,
       "hit": null
@@ -653,9 +653,9 @@
     {
       "date": "2026-12-18",
       "region": "eu",
-      "edition": "morning",
-      "level": "green",
-      "note": "",
+      "edition": "us-preopen",
+      "level": "orange",
+      "note": "UK retail sales beat forecasts; Novo Nordisk gains on US approval of obesity shot",
       "outcome": null,
       "move": null,
       "hit": null
