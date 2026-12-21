@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T13:23:56Z",
-  "edition": "us-preopen",
+  "updatedAt": "2026-12-21T19:49:31Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "orange",
@@ -10,7 +10,7 @@
       "note_de": "Futures +0,5 %, Tech-Rally geht weiter; Abstimmung über Chip-Exportlimits; PCE am Mittwoch",
       "note_ru": "Фьючерсы +0,5% на росте техсектора; голосование по чипам в Палате; PCE в среду",
       "note_zh": "期货涨0.5%，科技股续涨；众议院表决芯片管制；周三公布PCE",
-      "pulse": "S&P 500 closed +1.5% Fri · S&P 500 futures +0.5% · Nasdaq futures +0.6% · VIX 17.7 · US 10y 4.99%",
+      "pulse": "S&P 500 +0.5% midday · Nasdaq +0.2% · Dow +0.4% · Anthropic −11% · US 10y 5.02%",
       "events": [
         {
           "time": "2026-12-21T13:30:00Z",
@@ -65,6 +65,25 @@
       ],
       "stories": [
         {
+          "title": "Anthropic slides around 10% on its first day in the Nasdaq 100 as investors take profits after a record run",
+          "title_fr": "Anthropic recule d'environ 10 % pour son premier jour dans le Nasdaq 100, les investisseurs prenant leurs bénéfices après une envolée record",
+          "title_es": "Anthropic cae en torno a un 10 % en su primer día en el Nasdaq 100 por la toma de beneficios tras un avance récord",
+          "title_de": "Anthropic fällt am ersten Tag im Nasdaq 100 um rund 10 %, Anleger nehmen nach Rekordlauf Gewinne mit",
+          "title_ru": "Акции Anthropic падают примерно на 10% в первый день в Nasdaq 100: инвесторы фиксируют прибыль после рекордного роста",
+          "title_zh": "Anthropic纳入纳斯达克100指数首日下跌约10%，投资者在创纪录涨势后获利了结",
+          "source": "Reuters",
+          "date": "21 Dec",
+          "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/anthropic-slumps-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test/",
+          "level": "orange",
+          "why": "A $2 trillion stock falling hard can weigh on the Nasdaq and AI shares into tomorrow.",
+          "why_fr": "Une valeur de 2 000 milliards de dollars en forte baisse peut peser sur le Nasdaq et l'IA demain.",
+          "why_es": "La fuerte caída de un valor de 2 billones de dólares puede lastrar al Nasdaq y a la IA mañana.",
+          "why_de": "Ein kräftiges Minus bei einer 2-Billionen-Dollar-Aktie kann Nasdaq und KI-Werte morgen belasten.",
+          "why_ru": "Резкое падение акции стоимостью $2 трлн может давить на Nasdaq и бумаги ИИ завтра.",
+          "why_zh": "市值2万亿美元的股票大跌，可能拖累明日纳斯达克及AI板块。",
+          "breaking": true
+        },
+        {
           "title": "Senate passes AI chip export curbs; House votes on the package today as Nvidia scrutiny grows",
           "title_fr": "Le Sénat adopte des restrictions sur l'export de puces IA ; vote de la Chambre aujourd'hui, Nvidia sous pression",
           "title_es": "El Senado aprueba límites a la exportación de chips de IA; la Cámara vota hoy el paquete, con Nvidia en el foco",
@@ -118,7 +137,8 @@
           "why_ru": "PCE — любимый индикатор инфляции ФРС; высокий показатель укрепит ставки на повышение.",
           "why_zh": "PCE是美联储最看重的通胀指标，数据偏高将强化加息预期。"
         }
-      ]
+      ],
+      "updatedAt": null
     },
     "eu": {
       "level": "orange",
