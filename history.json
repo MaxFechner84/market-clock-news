@@ -673,9 +673,9 @@
     {
       "date": "2026-12-21",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Fed hike bets build before Wednesday's PCE data; House votes on chip export curbs",
+      "note": "Futures +0.5% as tech rally extends; House votes on chip curbs; PCE due Wednesday",
       "outcome": null,
       "move": null,
       "hit": null
@@ -683,9 +683,9 @@
     {
       "date": "2026-12-21",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Oil near $90 on Gulf tanker attacks; UK GDP revision Tuesday in short Christmas week",
+      "note": "DAX +1% on defence rally led by MTU; Novartis drags healthcare; UK GDP Tuesday",
       "outcome": null,
       "move": null,
       "hit": null
