@@ -646,9 +646,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Micron and Nike slip before the bell; triple-witching expiry may make trading choppy",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 1.47,
+      "hit": true
     },
     {
       "date": "2026-12-18",
@@ -656,9 +656,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "UK retail sales beat forecasts; Novo Nordisk gains on US approval of obesity shot",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 1.02,
+      "hit": true
     },
     {
       "date": "2026-12-18",
@@ -666,6 +666,36 @@
       "edition": "morning",
       "level": "red",
       "note": "BoJ hikes to 1.5%, a 31-year high (7–2 vote); Ueda press conference today",
+      "outcome": "scored",
+      "move": 0.6,
+      "hit": false
+    },
+    {
+      "date": "2026-12-21",
+      "region": "am",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Fed hike bets build before Wednesday's PCE data; House votes on chip export curbs",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-21",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Oil near $90 on Gulf tanker attacks; UK GDP revision Tuesday in short Christmas week",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-21",
+      "region": "as",
+      "edition": "morning",
+      "level": "red",
+      "note": "PBoC holds rates as expected; Nikkei +1.3%, Taiwan +2.9% as rebound extends",
       "outcome": null,
       "move": null,
       "hit": null
