@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T06:39:43Z",
-  "edition": "morning",
+  "updatedAt": "2026-12-22T09:49:35Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "orange",
@@ -129,7 +129,7 @@
       "note_de": "US-Chipbeschränkungen bedrohen ASML; UK-BIP um 8 Uhr MEZ; Imperial Brands im Blick",
       "note_ru": "Ограничения США на чипы угрожают ASML; ВВП Британии в 8:00 по Парижу; сделка по Imperial Brands",
       "note_zh": "美国芯片管制威胁阿斯麦；英国GDP巴黎时间8:00公布；关注帝国品牌收购案",
-      "pulse": "STOXX 600 ETF closed +0.7% Mon · STOXX 600 +0.5%, DAX +1.3% Mon · DAX futures +0.3% · Euro Stoxx 50 futures +0.2% · Brent $90.2",
+      "pulse": "STOXX 600 +0.6% · Banks +1.3% · Tech −1.1% · ASML −3% · Reckitt −6.8% (09:15 Paris)",
       "events": [
         {
           "time": "2026-12-22T07:00:00Z",
@@ -170,6 +170,25 @@
           "why_de": "ASML gehört zu Europas größten Aktien; Grenzen für ihr China-Geschäft belasten den Techsektor.",
           "why_ru": "ASML — одна из крупнейших акций Европы, ограничения продаж в Китай давят на техсектор.",
           "why_zh": "阿斯麦是欧洲市值最大的股票之一，限制其对华销售会拖累科技板块。"
+        },
+        {
+          "title": "Reckitt sinks almost 7% after cutting its 2026 sales outlook for a second time on weak China trading",
+          "title_fr": "Reckitt chute de près de 7 % après avoir abaissé pour la deuxième fois ses prévisions de ventes 2026, la Chine pesant",
+          "title_es": "Reckitt se hunde casi un 7 % tras recortar por segunda vez su previsión de ventas para 2026 por la debilidad en China",
+          "title_de": "Reckitt bricht um fast 7 % ein, nachdem der Konzern seine Umsatzprognose 2026 wegen China zum zweiten Mal senkt",
+          "title_ru": "Акции Reckitt упали почти на 7% после второго снижения прогноза продаж на 2026 год из-за слабого спроса в Китае",
+          "title_zh": "利洁时因中国业务疲软再度下调2026年销售预期，股价下跌近7%",
+          "source": "Yahoo Finance",
+          "date": "22 Dec",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/reckitt-cuts-2026-sales-growth-080553787.html",
+          "level": "orange",
+          "why": "A big consumer-goods firm cut its forecast again; the hit is mostly limited to consumer stocks.",
+          "why_fr": "Un grand groupe de biens de consommation réduit encore ses prévisions ; l'impact touche surtout le secteur.",
+          "why_es": "Un gran grupo de consumo recorta otra vez su previsión; el golpe se limita sobre todo al sector.",
+          "why_de": "Ein großer Konsumgüterkonzern senkt erneut die Prognose; betroffen ist vor allem die Konsumbranche.",
+          "why_ru": "Крупная компания потребтоваров снова снизила прогноз; удар в основном по потребительскому сектору.",
+          "why_zh": "大型消费品公司再度下调预期，影响主要局限于消费类股票。",
+          "breaking": true
         },
         {
           "title": "Altria and Japan Tobacco raise their Imperial Brands offer to £38.50 a share, about £29bn",
