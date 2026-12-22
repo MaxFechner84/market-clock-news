@@ -703,9 +703,9 @@
     {
       "date": "2026-12-22",
       "region": "am",
-      "edition": "morning",
-      "level": "orange",
-      "note": "Chip-curb bill heads to Trump; Paychex before the bell, PCE inflation on Wednesday",
+      "edition": "us-preopen",
+      "level": "red",
+      "note": "Nvidia over −4% premarket on chip curbs; Nasdaq futures −1.2%; PCE inflation Wednesday",
       "outcome": null,
       "move": null,
       "hit": null
@@ -713,9 +713,9 @@
     {
       "date": "2026-12-22",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "US chip curbs threaten ASML; UK GDP at 08:00 Paris; Imperial Brands bid in focus",
+      "note": "Chip curbs hit ASML; Reckitt −7% on outlook cut; UK Q3 growth revised down to 0.6%",
       "outcome": null,
       "move": null,
       "hit": null
