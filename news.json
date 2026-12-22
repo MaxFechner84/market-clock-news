@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T13:29:13Z",
-  "edition": "us-preopen",
+  "updatedAt": "2026-12-22T15:49:28Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "red",
@@ -101,22 +101,23 @@
           "why_zh": "债券收益率上升使股票估值显得更贵，周三的PCE数据可能进一步推高收益率。"
         },
         {
-          "title": "Oil holds near $90 as ship attacks in the Strait of Hormuz offset higher Saudi exports",
-          "title_fr": "Le pétrole se maintient vers 90 $, les attaques de navires dans le détroit d'Ormuz compensant la hausse des exportations saoudiennes",
-          "title_es": "El petróleo se mantiene cerca de 90 $: los ataques a buques en Ormuz compensan el aumento de las exportaciones saudíes",
-          "title_de": "Ölpreis hält sich bei rund 90 $: Angriffe auf Schiffe in der Straße von Hormus wiegen höhere saudische Exporte auf",
-          "title_ru": "Нефть держится около $90: атаки на суда в Ормузском проливе уравновешивают рост экспорта Саудовской Аравии",
-          "title_zh": "霍尔木兹海峡船只遇袭抵消沙特出口增加，油价维持在90美元附近",
+          "title": "Oil jumps 3% to a three-week high after Houthis claim strikes on Saudi energy sites",
+          "title_fr": "Le pétrole bondit de 3 % à un plus haut de trois semaines après des frappes revendiquées par les Houthis sur des sites énergétiques saoudiens",
+          "title_es": "El petróleo sube un 3 % hasta máximos de tres semanas tras los ataques reivindicados por los hutíes contra instalaciones energéticas saudíes",
+          "title_de": "Ölpreis steigt um 3 % auf Dreiwochenhoch, nachdem die Huthis Angriffe auf saudische Energieanlagen melden",
+          "title_ru": "Нефть подорожала на 3% до трёхнедельного максимума после заявлений хуситов об ударах по энергообъектам Саудовской Аравии",
+          "title_zh": "胡塞武装称袭击沙特能源设施，油价上涨3%至三周高点",
           "source": "Reuters",
           "date": "22 Dec",
-          "url": "https://live.euronext.com/en/financial-news/oil-prices-little-changed-rising-supply-middle-east-offsets-shipping-risks",
+          "url": "https://investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288",
           "level": "orange",
-          "why": "Oil prices feed into inflation and energy stocks, but prices barely moved today.",
-          "why_fr": "Le pétrole pèse sur l'inflation et les valeurs énergétiques, mais les cours ont peu bougé aujourd'hui.",
-          "why_es": "El crudo influye en la inflación y en las energéticas, aunque hoy apenas se ha movido.",
-          "why_de": "Der Ölpreis wirkt auf Inflation und Energiewerte, hat sich heute aber kaum bewegt.",
-          "why_ru": "Цены на нефть влияют на инфляцию и акции энергетиков, но сегодня почти не изменились.",
-          "why_zh": "油价影响通胀和能源股，但今天几乎没有变动。"
+          "why": "Pricier oil can lift inflation and bond yields right before Wednesday's PCE inflation data.",
+          "why_fr": "Un pétrole plus cher peut raviver l'inflation et les taux juste avant l'indice PCE de mercredi.",
+          "why_es": "Un petróleo más caro puede avivar la inflación y los rendimientos justo antes del PCE del miércoles.",
+          "why_de": "Teureres Öl kann Inflation und Anleiherenditen kurz vor den PCE-Daten am Mittwoch antreiben.",
+          "why_ru": "Дорогая нефть может подстегнуть инфляцию и доходности облигаций прямо перед данными PCE в среду.",
+          "why_zh": "油价走高可能推升通胀和债券收益率，而周三即将公布PCE通胀数据。",
+          "breaking": true
         }
       ],
       "updatedAt": "2026-12-22T13:29:13Z"
