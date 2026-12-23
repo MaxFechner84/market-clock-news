@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T06:41:15Z",
-  "edition": "morning",
+  "updatedAt": "2026-12-23T11:49:06Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "red",
@@ -220,13 +220,13 @@
     },
     "as": {
       "level": "red",
-      "note": "Hang Seng +2.2% on Tencent, Alibaba; Taiwan −3% on chip curbs; BoJ minutes tonight",
-      "note_fr": "Hang Seng +2,2 % grâce à Tencent et Alibaba ; Taïwan −3 % sur les restrictions de puces ; compte rendu de la BoJ ce soir",
-      "note_es": "Hang Seng +2,2 % por Tencent y Alibaba; Taiwán −3 % por los límites a chips; actas del BoJ esta noche",
-      "note_de": "Hang Seng +2,2 % dank Tencent, Alibaba; Taiwan −3 % wegen Chipbeschränkungen; BoJ-Protokoll heute Nacht",
-      "note_ru": "Hang Seng +2,2% на Tencent и Alibaba; Тайвань −3% из-за ограничений на чипы; протокол Банка Японии ночью",
-      "note_zh": "腾讯、阿里带动恒指涨2.2%；芯片限制令台股跌3%；日本央行纪要今晚公布",
-      "pulse": "Nikkei −0.9% · Hang Seng +2.2% · Taiex −3% · Kospi +0.9% · Shanghai −0.3% · ASX 200 +0.7%",
+      "note": "Taiex −3.6% on chip curbs; China weighs rare earth ban in reply; BoJ minutes tonight",
+      "note_fr": "Taiex −3,6 % sur les restrictions de puces ; la Chine envisage d'interdire les terres rares ; compte rendu BoJ ce soir",
+      "note_es": "Taiex −3,6 % por los límites a chips; China estudia vetar las tierras raras; actas del BoJ esta noche",
+      "note_de": "Taiex −3,6 % wegen Chipbeschränkungen; China erwägt Verbot Seltener Erden; BoJ-Protokoll heute Nacht",
+      "note_ru": "Taiex −3,6% из-за ограничений на чипы; Китай обдумывает запрет на редкоземельные металлы; протокол Банка Японии ночью",
+      "note_zh": "芯片限制令台股跌3.6%；中国考虑以稀土禁令反制；日本央行纪要今晚公布",
+      "pulse": "Nikkei −1.3% · Hang Seng +1.6% · Taiex −3.6% · Kospi +1.0% · Shanghai −0.7% · ASX 200 +0.9% (closes)",
       "events": [
         {
           "time": "2026-12-23T23:50:00Z",
@@ -285,6 +285,25 @@
           "why_de": "TSMC ist Asiens größtes Unternehmen – Chipbeschränkungen treffen Taiwans Gesamtmarkt und Japans Zulieferer.",
           "why_ru": "TSMC — крупнейшая компания Азии, поэтому ограничения бьют по всему рынку Тайваня и японским поставщикам.",
           "why_zh": "台积电是亚洲市值最大的公司，芯片限制会冲击整个台股及日本芯片供应商。"
+        },
+        {
+          "title": "China weighs wider rare earth export curbs, possibly a full ban, to hit back at the US chip bill",
+          "title_fr": "La Chine envisage d'élargir ses restrictions sur les terres rares, voire une interdiction totale, en riposte à la loi américaine sur les puces",
+          "title_es": "China estudia ampliar las restricciones a la exportación de tierras raras, incluso una prohibición total, en respuesta a la ley de chips de EE. UU.",
+          "title_de": "China erwägt schärfere Exportbeschränkungen für Seltene Erden, womöglich ein Komplettverbot, als Antwort auf das US-Chipgesetz",
+          "title_ru": "Китай рассматривает расширение ограничений на экспорт редкоземельных металлов, вплоть до полного запрета, в ответ на американский закон о чипах",
+          "title_zh": "中国考虑扩大稀土出口管制、甚至全面禁止出口，以反制美国芯片法案",
+          "source": "Reuters",
+          "date": "23 Dec",
+          "url": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html",
+          "level": "orange",
+          "why": "A rare earth ban could hit chip and car makers worldwide, but Beijing has not decided yet.",
+          "why_fr": "Une interdiction des terres rares toucherait puces et automobile dans le monde, mais Pékin n'a pas encore tranché.",
+          "why_es": "Una prohibición de tierras raras afectaría a chips y automoción en todo el mundo, pero Pekín aún no ha decidido.",
+          "why_de": "Ein Verbot Seltener Erden träfe Chip- und Autohersteller weltweit, doch Peking hat noch nicht entschieden.",
+          "why_ru": "Запрет на редкоземельные металлы ударит по производителям чипов и автомобилей по всему миру, но Пекин ещё не решил.",
+          "why_zh": "稀土禁令可能冲击全球芯片和汽车制造商，但北京尚未作出决定。",
+          "breaking": true
         },
         {
           "title": "China threatens countermeasures over the US chip bill as the US-China trade truce nears its 10 January end",
