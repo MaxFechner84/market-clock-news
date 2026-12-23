@@ -733,9 +733,9 @@
     {
       "date": "2026-12-23",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "red",
-      "note": "PCE inflation due 13:30 UTC; Trump undecided on chip curbs after Nvidia's 4.6% drop",
+      "note": "PCE inflation at 13:30 UTC with a January Fed hike priced; Trump wavers on chip curbs",
       "outcome": null,
       "move": null,
       "hit": null
@@ -743,9 +743,9 @@
     {
       "date": "2026-12-23",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Oil near $93 after Gulf attacks; chip curbs weigh on ASML; Xetra shut Thursday",
+      "note": "DAX up ~1.5% on a pre-Christmas rally; oil drop lifts airlines; US PCE at 14:30 CET",
       "outcome": null,
       "move": null,
       "hit": null
