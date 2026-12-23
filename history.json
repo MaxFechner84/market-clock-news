@@ -706,9 +706,9 @@
       "edition": "us-preopen",
       "level": "red",
       "note": "Nvidia over −4% premarket on chip curbs; Nasdaq futures −1.2%; PCE inflation Wednesday",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -0.38,
+      "hit": false
     },
     {
       "date": "2026-12-22",
@@ -716,9 +716,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Chip curbs hit ASML; Reckitt −7% on outlook cut; UK Q3 growth revised down to 0.6%",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 0.53,
+      "hit": true
     },
     {
       "date": "2026-12-22",
@@ -726,6 +726,36 @@
       "edition": "morning",
       "level": "red",
       "note": "US chip curbs hit Kospi and Taiwan; China vows countermeasures; BoJ minutes tonight",
+      "outcome": "scored",
+      "move": -0.31,
+      "hit": false
+    },
+    {
+      "date": "2026-12-23",
+      "region": "am",
+      "edition": "morning",
+      "level": "red",
+      "note": "PCE inflation due 13:30 UTC; Trump undecided on chip curbs after Nvidia's 4.6% drop",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-23",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Oil near $93 after Gulf attacks; chip curbs weigh on ASML; Xetra shut Thursday",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-23",
+      "region": "as",
+      "edition": "morning",
+      "level": "red",
+      "note": "Hang Seng +2.2% on Tencent, Alibaba; Taiwan −3% on chip curbs; BoJ minutes tonight",
       "outcome": null,
       "move": null,
       "hit": null
