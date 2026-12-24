@@ -736,9 +736,9 @@
       "edition": "us-preopen",
       "level": "red",
       "note": "PCE inflation at 13:30 UTC with a January Fed hike priced; Trump wavers on chip curbs",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 0.79,
+      "hit": false
     },
     {
       "date": "2026-12-23",
@@ -746,9 +746,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "DAX up ~1.5% on a pre-Christmas rally; oil drop lifts airlines; US PCE at 14:30 CET",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 0.93,
+      "hit": true
     },
     {
       "date": "2026-12-23",
@@ -756,6 +756,36 @@
       "edition": "morning",
       "level": "red",
       "note": "Hang Seng +2.2% on Tencent, Alibaba; Taiwan −3% on chip curbs; BoJ minutes tonight",
+      "outcome": "scored",
+      "move": 0.15,
+      "hit": false
+    },
+    {
+      "date": "2026-12-24",
+      "region": "am",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Short session to 1 p.m. ET; core PCE at 3-year high keeps a January Fed hike in play",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-24",
+      "region": "eu",
+      "edition": "morning",
+      "level": "green",
+      "note": "",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-24",
+      "region": "as",
+      "edition": "morning",
+      "level": "orange",
+      "note": "US-China truce extended to July 10, but rare earth risk remains; Tokyo CPI tonight",
       "outcome": null,
       "move": null,
       "hit": null
