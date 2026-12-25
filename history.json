@@ -766,9 +766,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Short session to 1 p.m. ET; Trump has until Jan 1 to act on the AI chip export bill",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 0.79,
+      "hit": true
     },
     {
       "date": "2026-12-24",
@@ -776,9 +776,9 @@
       "edition": "us-preopen",
       "level": "green",
       "note": "",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 0.22,
+      "hit": true
     },
     {
       "date": "2026-12-24",
@@ -786,6 +786,36 @@
       "edition": "morning",
       "level": "orange",
       "note": "US-China truce extended to July 10, but rare earth risk remains; Tokyo CPI tonight",
+      "outcome": "scored",
+      "move": 0.58,
+      "hit": true
+    },
+    {
+      "date": "2026-12-25",
+      "region": "am",
+      "edition": "morning",
+      "level": "orange",
+      "note": "US markets shut today; Trump says he'll sign the AI chip export bill by Jan 1",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-25",
+      "region": "eu",
+      "edition": "morning",
+      "level": "green",
+      "note": "",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-25",
+      "region": "as",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Tokyo core inflation hits 3.1%, backing BOJ hikes; China weighs rare earth retaliation",
       "outcome": null,
       "move": null,
       "hit": null
