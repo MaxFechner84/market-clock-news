@@ -793,9 +793,9 @@
     {
       "date": "2026-12-25",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "US markets shut today; Trump says he'll sign the AI chip export bill by Jan 1",
+      "note": "US markets shut today; Trump has until Jan 1 to sign or veto the AI chip export bill",
       "outcome": null,
       "move": null,
       "hit": null
@@ -803,9 +803,9 @@
     {
       "date": "2026-12-25",
       "region": "eu",
-      "edition": "morning",
-      "level": "green",
-      "note": "",
+      "edition": "us-preopen",
+      "level": "orange",
+      "note": "Markets shut today; EU objects to US chip bill that would extend China curbs to allies",
       "outcome": null,
       "move": null,
       "hit": null
