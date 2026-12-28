@@ -819,6 +819,36 @@
       "outcome": null,
       "move": null,
       "hit": null
+    },
+    {
+      "date": "2026-12-28",
+      "region": "am",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Chip curbs set to become law unsigned; Fed minutes Wed as traders eye a January hike",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-28",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "US chip law reaches ASML's China sales; London shut today; Xetra closes early Wed",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-28",
+      "region": "as",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Chip stocks slide as US curbs near law; BOJ summary keeps more rate hikes in play",
+      "outcome": null,
+      "move": null,
+      "hit": null
     }
   ]
 }
