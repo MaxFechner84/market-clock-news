@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-28T06:42:56Z",
-  "edition": "morning",
+  "updatedAt": "2026-12-28T09:59:20Z",
+  "edition": "breaking",
   "regions": {
     "am": {
-      "level": "orange",
-      "note": "Chip curbs set to become law unsigned; Fed minutes Wed as traders eye a January hike",
-      "note_fr": "Les restrictions sur les puces deviendront loi sans signature ; compte rendu de la Fed mercredi, hausse en janvier en vue",
-      "note_es": "Las restricciones a los chips serán ley sin firma; actas de la Fed el miércoles, con una subida en enero en el punto de mira",
-      "note_de": "Chip-Beschränkungen werden ohne Unterschrift Gesetz; Fed-Protokoll am Mittwoch, Januar-Erhöhung im Blick",
-      "note_ru": "Ограничения на чипы вступят в силу без подписи; протокол ФРС в среду, рынок ждёт повышения в январе",
-      "note_zh": "芯片限制将未经签署成为法律；美联储纪要周三公布，市场关注1月加息",
-      "pulse": "S&P 500 closed +0.7% (Thu) · S&P 500 futures −0.3% · Nasdaq 100 futures −0.4% · Dow futures −0.2%",
+      "level": "red",
+      "note": "US strikes Havana, Nasdaq futures ~−1%; chip curbs and Fed minutes Wed also in focus",
+      "note_fr": "Frappes américaines sur La Havane, Nasdaq à terme vers −1 % ; puces et Fed mercredi en vue",
+      "note_es": "EE. UU. ataca La Habana, futuros del Nasdaq ~−1 %; chips y actas de la Fed el miércoles",
+      "note_de": "US-Angriff auf Havanna, Nasdaq-Futures ~−1 %; Chip-Gesetz und Fed-Protokoll am Mittwoch",
+      "note_ru": "Удар США по Гаване, фьючерсы Nasdaq ~−1%; в фокусе также чипы и протокол ФРС в среду",
+      "note_zh": "美国空袭哈瓦那，纳指期货跌约1%；芯片限制与周三美联储纪要亦受关注",
+      "pulse": "S&P 500 futures −0.6% · Nasdaq 100 futures −1.0% · Dow futures −0.3% · Brent $88.2 (flat)",
       "events": [
         {
           "time": "2026-12-28T13:30:00Z",
@@ -64,6 +64,25 @@
         }
       ],
       "stories": [
+        {
+          "title": "US strikes military sites in Havana, Cuba; Nasdaq futures fall about 1% and the dollar gains",
+          "title_fr": "Les États-Unis frappent des sites militaires à La Havane ; les contrats sur le Nasdaq cèdent environ 1 % et le dollar monte",
+          "title_es": "EE. UU. ataca instalaciones militares en La Habana; los futuros del Nasdaq caen cerca de un 1 % y el dólar sube",
+          "title_de": "USA greifen Militäranlagen in Havanna an; Nasdaq-Futures fallen um rund 1 %, der Dollar legt zu",
+          "title_ru": "США нанесли удар по военным объектам в Гаване; фьючерсы на Nasdaq падают примерно на 1%, доллар растёт",
+          "title_zh": "美国空袭古巴哈瓦那军事设施；纳斯达克期货跌约1%，美元走强",
+          "source": "Bloomberg",
+          "date": "28 Dec",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/trump-says-us-launched-precision-strike-against-sites-in-cuba",
+          "level": "red",
+          "why": "A surprise US military strike raises war risk and pushes investors out of stocks today.",
+          "why_fr": "Une frappe militaire américaine surprise accroît le risque de conflit et pousse les investisseurs à vendre des actions dès aujourd'hui.",
+          "why_es": "Un ataque militar sorpresa de EE. UU. eleva el riesgo de conflicto y empuja hoy a los inversores a vender acciones.",
+          "why_de": "Ein überraschender US-Militärschlag erhöht das Kriegsrisiko und treibt Anleger heute aus Aktien.",
+          "why_ru": "Неожиданный военный удар США повышает риск войны и уже сегодня толкает инвесторов к продаже акций.",
+          "why_zh": "美国突然发动军事打击，加剧冲突风险，今日促使投资者抛售股票。",
+          "breaking": true
+        },
         {
           "title": "Trump won't sign the AI chip export bill but will let it become law, saying it hurts ties with China",
           "title_fr": "Trump ne signera pas la loi sur les exportations de puces IA mais la laissera entrer en vigueur, jugeant qu'elle nuit aux liens avec la Chine",
