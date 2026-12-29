@@ -826,9 +826,9 @@
       "edition": "us-preopen",
       "level": "red",
       "note": "US strike on Cuba and China chip curbs hit tech; Nasdaq futures −1%; Fed minutes Wed",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -0.16,
+      "hit": false
     },
     {
       "date": "2026-12-28",
@@ -836,9 +836,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "US chip curbs hit ASML and STMicro; thin trade with London shut; Xetra closes early Wed",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": 0.44,
+      "hit": true
     },
     {
       "date": "2026-12-28",
@@ -846,6 +846,36 @@
       "edition": "morning",
       "level": "orange",
       "note": "Chip stocks slide as US curbs near law; BOJ summary keeps more rate hikes in play",
+      "outcome": "scored",
+      "move": -0.94,
+      "hit": true
+    },
+    {
+      "date": "2026-12-29",
+      "region": "am",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Fed minutes Wed after December hike; Cuba next steps and China chip law in focus",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-29",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Oil up 1% on Hormuz tanker attacks; London reopens; Xetra's last 2026 session Wed",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-29",
+      "region": "as",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Chip stocks rebound; yen near intervention zone; China PMIs early Thursday",
       "outcome": null,
       "move": null,
       "hit": null
