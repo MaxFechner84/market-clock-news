@@ -853,9 +853,9 @@
     {
       "date": "2026-12-29",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Fed minutes Wed after December hike; Cuba next steps and China chip law in focus",
+      "note": "10-yr yield near 5.1% before 7-yr auction; Fed minutes Wed; Cuba cuts US ties",
       "outcome": null,
       "move": null,
       "hit": null
@@ -863,9 +863,9 @@
     {
       "date": "2026-12-29",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Oil up 1% on Hormuz tanker attacks; London reopens; Xetra's last 2026 session Wed",
+      "note": "Oil firm on Hormuz attacks; Bund yields near 1-month high; Xetra's last 2026 session Wed",
       "outcome": null,
       "move": null,
       "hit": null
