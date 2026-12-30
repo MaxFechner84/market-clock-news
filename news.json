@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-30T13:29:48Z",
-  "edition": "us-preopen",
+  "updatedAt": "2026-12-30T19:48:52Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "orange",
-      "note": "Fed minutes at 2 p.m. ET with the 10-yr near 5.1%; cyber stocks jump after Google AI hack",
-      "note_fr": "Compte rendu de la Fed à 20h (Paris), taux à 10 ans proche de 5,1% ; la cybersécurité bondit après le piratage IA de Google",
-      "note_es": "Actas de la Fed a las 20:00 (CET) con el bono a 10 años cerca del 5,1%; la ciberseguridad sube tras el hackeo de IA de Google",
-      "note_de": "Fed-Protokoll um 20 Uhr MEZ, 10-jährige Rendite nahe 5,1%; Cybersecurity-Aktien steigen nach Google-KI-Hack",
-      "note_ru": "Протокол ФРС в 14:00 по Нью-Йорку, доходность 10-летних около 5,1%; киберзащита растёт после взлома ИИ Google",
-      "note_zh": "美联储纪要美东14:00公布，10年期美债收益率近5.1%；谷歌AI遭黑客入侵后网络安全股大涨",
-      "pulse": "SPY (S&P 500 ETF) closed −0.31% (Tue) · S&P 500 futures +0.15% · Nasdaq 100 futures +0.5% · VIX 15.6 · US 10-yr 5.06%",
+      "note": "Stocks fall ~1% as Fed minutes back more rate hikes; 10-year yield near 5.1%",
+      "note_fr": "Actions en baisse d'env. 1 % : la Fed prête à relever encore ses taux ; 10 ans près de 5,1 %",
+      "note_es": "Bolsa cae ~1 %: actas de la Fed apoyan más subidas; bono a 10 años cerca del 5,1 %",
+      "note_de": "Aktien ~1 % tiefer: Fed-Protokoll stützt weitere Zinsschritte; 10-J.-Rendite fast 5,1 %",
+      "note_ru": "Акции теряют около 1%: протокол ФРС за новые повышения ставки; 10-летние около 5,1%",
+      "note_zh": "美联储纪要支持继续加息，美股跌约1%；10年期美债收益率近5.1%",
+      "pulse": "S&P 500 −1.2% · Nasdaq −1.3% · Dow −1.1% · VIX 17.0 · US 10-yr 5.06% (2:23 p.m. ET)",
       "events": [
         {
           "time": "2026-12-30T14:45:00Z",
@@ -64,6 +64,25 @@
         }
       ],
       "stories": [
+        {
+          "title": "Wall Street falls about 1% as Fed minutes show nearly all officials expect more rate hikes",
+          "title_fr": "Wall Street recule d'environ 1 % : les minutes de la Fed montrent que presque tous les responsables prévoient d'autres hausses de taux",
+          "title_es": "Wall Street cae cerca de un 1 % tras unas actas de la Fed en las que casi todos los miembros prevén más subidas de tipos",
+          "title_de": "Wall Street verliert rund 1 %: Fed-Protokoll zeigt, dass fast alle Notenbanker weitere Zinserhöhungen erwarten",
+          "title_ru": "Уолл-стрит падает примерно на 1%: протокол ФРС показал, что почти все члены ожидают новых повышений ставки",
+          "title_zh": "美联储会议纪要显示几乎所有官员预计将进一步加息，华尔街股市下跌约1%",
+          "source": "Yahoo Finance",
+          "date": "30 Dec",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+          "level": "orange",
+          "why": "The whole US market is down about 1%, but more rate hikes were already widely expected.",
+          "why_fr": "Tout le marché américain perd environ 1 %, mais de nouvelles hausses de taux étaient déjà largement attendues.",
+          "why_es": "Todo el mercado estadounidense cae cerca de un 1 %, pero ya se esperaban ampliamente más subidas de tipos.",
+          "why_de": "Der gesamte US-Markt verliert rund 1 %, doch weitere Zinserhöhungen waren bereits weitgehend erwartet.",
+          "why_ru": "Весь рынок США теряет около 1%, но новые повышения ставки и так широко ожидались.",
+          "why_zh": "美国整体市场下跌约1%，但进一步加息早已在市场普遍预期之中。",
+          "breaking": true
+        },
         {
           "title": "Dollar near a 22-month high and 10-year yield at 5.06% before Fed minutes; 84% odds of a January hike",
           "source": "Reuters",
