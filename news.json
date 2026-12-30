@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T06:39:08Z",
-  "edition": "morning",
+  "updatedAt": "2026-12-30T11:49:42Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "orange",
@@ -146,7 +146,7 @@
       "note_de": "Öl und Euro nahe Tiefs; verkürzter letzter Xetra-Handel; Fed-Protokoll heute Abend",
       "note_ru": "Нефть и евро у минимумов; сокращённая последняя сессия Xetra; протокол ФРС вечером",
       "note_zh": "油价和欧元徘徊低位；Xetra年内最后缩短交易日；今晚公布美联储纪要",
-      "pulse": "STOXX 600 closed +0.07% (662.0) · DAX indicated +0.2% · Euro Stoxx 50 futures +0.1% · Brent $88.6 (−0.9%)",
+      "pulse": "STOXX 600 +0.2% · Nasdaq 100 futures +0.3% · Euro $1.061 (−0.2%) · Brent $87.9 (−1.6%) · Bund 10-yr 3.29%",
       "events": [
         {
           "time": "2026-12-30T08:00:00Z",
@@ -237,6 +237,25 @@
           "why_zh": "欧元疲软利好出口商，但也意味着美国利率更高，对股价构成压力。"
         },
         {
+          "title": "Kering shares drop over 3% after a leaked video shows CEO de Meo mocking Gucci's top clients",
+          "title_fr": "L'action Kering chute de plus de 3 % après une vidéo où le PDG Luca de Meo se moque des meilleurs clients de Gucci",
+          "title_es": "Las acciones de Kering caen más de un 3 % tras un vídeo filtrado en el que el CEO De Meo se burla de los grandes clientes de Gucci",
+          "title_de": "Kering-Aktie fällt um mehr als 3 %, nachdem ein geleaktes Video CEO de Meo beim Spott über Guccis Top-Kunden zeigt",
+          "title_ru": "Акции Kering упали более чем на 3% после утечки видео, где CEO Лука де Мео высмеивает топ-клиентов Gucci",
+          "title_zh": "开云股价跌逾3%，泄露视频显示CEO德梅奥嘲讽古驰顶级客户",
+          "source": "Bloomberg",
+          "date": "30 Dec",
+          "url": "https://www.swissinfo.ch/eng/stocks-drift-toward-year-end-as-fed-minutes-loom:-markets-wrap/92612489",
+          "level": "orange",
+          "why": "A big luxury group hit by an image scandal today; it can weigh on the luxury sector.",
+          "why_fr": "Un grand groupe de luxe frappé aujourd'hui par un scandale d'image, qui peut peser sur tout le secteur.",
+          "why_es": "Un gran grupo de lujo golpeado hoy por un escándalo de imagen que puede lastrar al sector.",
+          "why_de": "Ein großer Luxuskonzern steckt heute in einem Imageskandal, der die ganze Luxusbranche belasten kann.",
+          "why_ru": "Крупный люксовый концерн сегодня попал в имиджевый скандал, что может давить на весь сектор.",
+          "why_zh": "大型奢侈品集团今日陷入形象丑闻，可能拖累整个奢侈品板块。",
+          "breaking": true
+        },
+        {
           "title": "STOXX 600 edges up 0.1% in thin trade; energy stocks gain 1.6% on Hormuz attacks",
           "title_fr": "Le STOXX 600 gagne 0,1% dans un marché peu actif ; l'énergie prend 1,6% avec les attaques à Ormuz",
           "title_es": "El STOXX 600 sube un 0,1% con poco volumen; las energéticas ganan un 1,6% por los ataques en Ormuz",
@@ -272,7 +291,8 @@
           "why_ru": "В конце года объёмы малы, поэтому без крупных новостей движения обычно невелики.",
           "why_zh": "年末交投清淡，除非有重大消息，波动通常较小。"
         }
-      ]
+      ],
+      "updatedAt": "2026-12-30T11:49:42Z"
     },
     "as": {
       "level": "orange",
