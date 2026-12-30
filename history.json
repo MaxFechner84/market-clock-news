@@ -883,9 +883,9 @@
     {
       "date": "2026-12-30",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Fed minutes tonight with the 10-yr near 5.1%; Google AI hack and death cross weigh on tech",
+      "note": "Fed minutes at 2 p.m. ET with the 10-yr near 5.1%; cyber stocks jump after Google AI hack",
       "outcome": null,
       "move": null,
       "hit": null
@@ -893,9 +893,9 @@
     {
       "date": "2026-12-30",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Oil and euro near lows; shortened last Xetra session; Fed minutes tonight",
+      "note": "Oil slides on big US stock build; Kering −3.6%; STOXX near record before Fed minutes",
       "outcome": null,
       "move": null,
       "hit": null
