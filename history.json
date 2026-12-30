@@ -816,9 +816,9 @@
       "edition": "morning",
       "level": "orange",
       "note": "Tokyo core inflation hits 3.1%, backing BOJ hikes; China weighs rare earth retaliation",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -0.15,
+      "hit": false
     },
     {
       "date": "2026-12-28",
@@ -856,9 +856,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "10-yr yield near 5.1% before 7-yr auction; Fed minutes Wed; Cuba cuts US ties",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -0.31,
+      "hit": false
     },
     {
       "date": "2026-12-29",
@@ -866,9 +866,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Oil firm on Hormuz attacks; Bund yields near 1-month high; Xetra's last 2026 session Wed",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -0.17,
+      "hit": false
     },
     {
       "date": "2026-12-29",
@@ -876,6 +876,36 @@
       "edition": "morning",
       "level": "orange",
       "note": "Chip stocks rebound; yen near intervention zone; China PMIs early Thursday",
+      "outcome": "scored",
+      "move": 1.05,
+      "hit": true
+    },
+    {
+      "date": "2026-12-30",
+      "region": "am",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Fed minutes tonight with the 10-yr near 5.1%; Google AI hack and death cross weigh on tech",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-30",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Oil and euro near lows; shortened last Xetra session; Fed minutes tonight",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-30",
+      "region": "as",
+      "edition": "morning",
+      "level": "orange",
+      "note": "AI doubts hit chips, Kospi −1.6%; yen spike stirs intervention talk; China PMIs Thursday",
       "outcome": null,
       "move": null,
       "hit": null
