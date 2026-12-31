@@ -886,9 +886,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Fed minutes at 2 p.m. ET with the 10-yr near 5.1%; cyber stocks jump after Google AI hack",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -0.9,
+      "hit": true
     },
     {
       "date": "2026-12-30",
@@ -896,9 +896,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Oil slides on big US stock build; Kering −3.6%; STOXX near record before Fed minutes",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -0.02,
+      "hit": false
     },
     {
       "date": "2026-12-30",
@@ -906,6 +906,36 @@
       "edition": "morning",
       "level": "orange",
       "note": "AI doubts hit chips, Kospi −1.6%; yen spike stirs intervention talk; China PMIs Thursday",
+      "outcome": "scored",
+      "move": 0.76,
+      "hit": true
+    },
+    {
+      "date": "2026-12-31",
+      "region": "am",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Fed minutes back more hikes; futures flat into 2026's last session; bonds close early",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-31",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Oil jumps ~4% on Iran strike report; half-day finale with Frankfurt shut",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2026-12-31",
+      "region": "as",
+      "edition": "morning",
+      "level": "orange",
+      "note": "China factory PMI stays below 50; thin year-end trade with Tokyo and Seoul closed",
       "outcome": null,
       "move": null,
       "hit": null
