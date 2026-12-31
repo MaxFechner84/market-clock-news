@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T13:25:06Z",
-  "edition": "us-preopen",
+  "updatedAt": "2026-12-31T17:49:04Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "red",
@@ -10,7 +10,7 @@
       "note_de": "Öl +6 % wegen möglicher neuer Iran-Angriffe; Kupferzoll treibt Minenwerte",
       "note_ru": "Нефть +6% на фоне возможных ударов по Ирану; пошлина на медь поднимает горняков",
       "note_zh": "传特朗普考虑再打伊朗，油价涨6%；铜关税提振矿业股",
-      "pulse": "S&P 500 (SPY) closed −0.9% Wed · S&P 500 futures −0.4% · Nasdaq 100 futures −0.5% · VIX 17.97 · US 10-yr 5.15% · Brent $89.50 (+6.2%)",
+      "pulse": "S&P 500 −1.2% · Nasdaq −1.4% · Dow −1.1% (11:31 ET) · Anthropic (ANT) −5.4%",
       "events": [
         {
           "time": "2026-12-31T13:30:00Z",
@@ -107,6 +107,25 @@
           "why_de": "Weitere Zinserhöhungen würden alle Aktien belasten; die 10-jährige Rendite liegt schon über 5 %.",
           "why_ru": "Новые повышения ставок давят на все акции; доходность 10-летних уже выше 5%.",
           "why_zh": "进一步加息将压制所有股票；10年期美债收益率已高于5%。"
+        },
+        {
+          "title": "Anthropic stock falls about 6% after its CEO says more researchers will move to security, even if it slows models",
+          "title_fr": "L'action Anthropic recule d'environ 6 % après que son PDG a annoncé renforcer la sécurité, quitte à ralentir ses modèles",
+          "title_es": "Anthropic cae cerca de un 6 % en bolsa después de que su consejero delegado priorice la seguridad aunque frene sus modelos",
+          "title_de": "Anthropic-Aktie fällt rund 6 %, nachdem der CEO mehr Forscher für Sicherheit ankündigt – auch wenn das Modelle bremst",
+          "title_ru": "Акции Anthropic падают примерно на 6% после слов гендиректора о переводе исследователей в безопасность ценой замедления моделей",
+          "title_zh": "Anthropic首席执行官称将调派更多研究人员负责安全、即便拖慢模型开发，股价下跌约6%",
+          "source": "Yahoo Finance",
+          "date": "31 Dec",
+          "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html",
+          "level": "orange",
+          "why": "A big AI stock falling adds to worries already weighing on tech shares today.",
+          "why_fr": "La chute d'une grande valeur de l'IA s'ajoute aux inquiétudes qui pèsent déjà sur la tech aujourd'hui.",
+          "why_es": "La caída de un gran valor de IA se suma a las dudas que ya lastran hoy a las tecnológicas.",
+          "why_de": "Der Kursrutsch eines großen KI-Werts verstärkt die Sorgen, die heute ohnehin auf Tech-Aktien lasten.",
+          "why_ru": "Падение крупной ИИ-компании усиливает опасения, которые уже давят на техсектор сегодня.",
+          "why_zh": "大型AI股下跌，加剧了今日已在拖累科技股的担忧。",
+          "breaking": true
         }
       ]
     },
