@@ -913,9 +913,9 @@
     {
       "date": "2026-12-31",
       "region": "am",
-      "edition": "morning",
-      "level": "orange",
-      "note": "Fed minutes back more hikes; futures flat into 2026's last session; bonds close early",
+      "edition": "us-preopen",
+      "level": "red",
+      "note": "Oil +6% on report Trump weighs new Iran strikes; copper tariff lifts miners",
       "outcome": null,
       "move": null,
       "hit": null
@@ -923,9 +923,9 @@
     {
       "date": "2026-12-31",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Oil jumps ~4% on Iran strike report; half-day finale with Frankfurt shut",
+      "note": "Year's trading over; Iran mine attacks and oil spike are the risk for Monday's reopen",
       "outcome": null,
       "move": null,
       "hit": null
