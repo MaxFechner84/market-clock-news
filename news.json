@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-31T06:43:58Z",
-  "edition": "morning",
+  "updatedAt": "2026-12-31T11:49:49Z",
+  "edition": "breaking",
   "regions": {
     "am": {
       "level": "orange",
-      "note": "Fed minutes back more hikes; futures flat into 2026's last session; bonds close early",
-      "note_fr": "Les minutes de la Fed plaident pour d'autres hausses ; futures stables avant la dernière séance de 2026",
-      "note_es": "Las actas de la Fed apuntan a más subidas; futuros planos ante la última sesión de 2026",
-      "note_de": "Fed-Protokoll stützt weitere Zinserhöhungen; Futures flach vor letzter Sitzung 2026",
-      "note_ru": "Протокол ФРС за новые повышения; фьючерсы без изменений перед последней сессией 2026 года",
-      "note_zh": "美联储纪要支持进一步加息；2026年最后交易日前期货持平，债市提前收盘",
-      "pulse": "S&P 500 closed −0.84% · S&P 500 futures −0.2% · Nasdaq 100 futures −0.1% · VIX 16.8 · US 10-yr 5.06%",
+      "note": "Oil ~6% higher on Iran strike report and Hormuz mine claim; US futures dip",
+      "note_fr": "Pétrole en hausse d'environ 6 % (Iran, mines à Ormuz) ; futures en baisse",
+      "note_es": "El crudo sube un 6 % por Irán y las minas en Ormuz; futuros a la baja",
+      "note_de": "Öl rund 6% höher wegen Iran und Minen in Hormus; Futures im Minus",
+      "note_ru": "Нефть +6% из-за Ирана и мин в Ормузе; фьючерсы снижаются",
+      "note_zh": "伊朗打击传闻与霍尔木兹触雷说法推动油价涨约6%；美股期货走低",
+      "pulse": "S&P 500 futures −0.4% · Nasdaq 100 futures −0.5% · US 10-yr 5.13% · Brent $89.42 (+6.1%) · WTI $80.95 (+6%)",
       "events": [
         {
           "time": "2026-12-31T13:30:00Z",
@@ -54,6 +54,25 @@
         }
       ],
       "stories": [
+        {
+          "title": "Iran says 7 tankers caught fire after hitting mines in Hormuz; Reuters could not verify the claim",
+          "title_fr": "L'Iran affirme que 7 pétroliers ont pris feu après avoir heurté des mines dans le détroit d'Ormuz ; Reuters n'a pas pu le vérifier",
+          "title_es": "Irán afirma que 7 petroleros se incendiaron tras chocar con minas en Ormuz; Reuters no pudo verificarlo",
+          "title_de": "Iran: 7 Tanker nach Minentreffern in der Straße von Hormus in Brand; Reuters konnte das nicht prüfen",
+          "title_ru": "Иран заявил, что 7 танкеров загорелись после подрыва на минах в Ормузском проливе; Reuters не смог это проверить",
+          "title_zh": "伊朗称7艘油轮在霍尔木兹海峡触雷起火；路透社未能核实该说法",
+          "source": "Reuters",
+          "date": "31 Dec",
+          "url": "https://www.brecorder.com/news/40456168/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz",
+          "level": "orange",
+          "why": "Threats to oil shipping push crude higher, which feeds rate-hike fears before today's US session.",
+          "why_fr": "Les menaces sur le transport pétrolier font grimper le brut et ravivent la crainte de hausses de taux.",
+          "why_es": "Las amenazas al transporte de crudo encarecen el petróleo y avivan el temor a subidas de tipos.",
+          "why_de": "Gefahren für Öltransporte treiben den Ölpreis und schüren Sorgen vor Zinserhöhungen.",
+          "why_ru": "Угрозы танкерам толкают нефть вверх и усиливают опасения повышения ставок.",
+          "why_zh": "油运受威胁推高油价，加剧市场对加息的担忧。",
+          "breaking": true
+        },
         {
           "title": "Fed minutes show officials flagging more inflation risks; traders put 85% odds on a January rate hike",
           "source": "AP / WTOP",
