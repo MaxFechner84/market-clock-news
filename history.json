@@ -916,9 +916,9 @@
       "edition": "us-preopen",
       "level": "red",
       "note": "Oil +6% on report Trump weighs new Iran strikes; copper tariff lifts miners",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -0.85,
+      "hit": false
     },
     {
       "date": "2026-12-31",
@@ -926,9 +926,9 @@
       "edition": "us-preopen",
       "level": "orange",
       "note": "Year's trading over; Iran mine attacks and oil spike are the risk for Monday's reopen",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -0.05,
+      "hit": false
     },
     {
       "date": "2026-12-31",
@@ -936,6 +936,36 @@
       "edition": "morning",
       "level": "orange",
       "note": "China factory PMI stays below 50; thin year-end trade with Tokyo and Seoul closed",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2027-01-01",
+      "region": "am",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Markets shut; Iran strike risk and 5.2% yields in focus before Friday's jobs data",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2027-01-01",
+      "region": "eu",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Markets shut; oil near $90 on Iran risk, euro-zone inflation flash due Wednesday",
+      "outcome": null,
+      "move": null,
+      "hit": null
+    },
+    {
+      "date": "2027-01-01",
+      "region": "as",
+      "edition": "morning",
+      "level": "orange",
+      "note": "Markets shut till Monday; US chip curbs take effect as China weighs its response",
       "outcome": null,
       "move": null,
       "hit": null
