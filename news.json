@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2027-01-01T06:40:01Z",
-  "edition": "morning",
+  "updatedAt": "2027-01-01T13:28:46Z",
+  "edition": "us-preopen",
   "regions": {
     "am": {
       "level": "orange",
-      "note": "Markets shut; Iran strike risk and 5.2% yields in focus before Friday's jobs data",
-      "note_fr": "Marchés fermés ; risque de frappes contre l'Iran et taux à 5,2 % avant l'emploi de vendredi",
-      "note_es": "Mercados cerrados; riesgo de ataque a Irán y bonos al 5,2 % antes del empleo del viernes",
-      "note_de": "Börsen zu; Iran-Angriffsrisiko und 5,2 % Rendite im Blick vor Arbeitsmarktdaten am Freitag",
-      "note_ru": "Биржи закрыты; в фокусе риск удара по Ирану и доходность 5,2% перед данными о занятости в пятницу",
-      "note_zh": "休市；周五非农数据前，关注对伊朗打击风险及5.2%的国债收益率",
-      "pulse": "S&P 500 closed −0.9% (Thu) · Nasdaq −0.96% · US 10-yr 5.2% · WTI $80.87 (+5.9%) · US markets closed today",
+      "note": "Markets shut; Trump says no Iran strike imminent, but oil and 5.2% yields weigh",
+      "note_fr": "Marchés fermés ; Trump exclut une frappe imminente contre l'Iran, mais pétrole et taux à 5,2 % pèsent",
+      "note_es": "Mercados cerrados; Trump descarta un ataque inminente a Irán, pero pesan el crudo y el bono al 5,2 %",
+      "note_de": "Börsen zu; Trump sieht keinen unmittelbaren Iran-Angriff, doch Öl und 5,2 % Rendite belasten",
+      "note_ru": "Биржи закрыты; Трамп не видит скорого удара по Ирану, но давят нефть и доходность 5,2%",
+      "note_zh": "休市；特朗普称对伊朗打击并非迫在眉睫，但油价与5.2%的国债收益率仍构成压力",
+      "pulse": "S&P 500 closed −0.90% (Thu) · Nasdaq −0.96% · US 10-yr 5.21% · WTI $80.87 (+5.9%) · US markets closed today; futures reopen Sunday",
       "events": [
         {
           "time": "2027-01-04T14:45:00Z",
@@ -65,6 +65,24 @@
       ],
       "stories": [
         {
+          "title": "Trump says no new Iran strikes are imminent but warns Tehran is \"misbehaving\"",
+          "title_fr": "Trump affirme qu'aucune frappe contre l'Iran n'est imminente, mais juge que Téhéran « se conduit mal »",
+          "title_es": "Trump dice que no hay ataques inminentes contra Irán, pero advierte de que Teherán «se porta mal»",
+          "title_de": "Trump: Keine neuen Angriffe auf Iran unmittelbar geplant – Teheran benehme sich aber „schlecht“",
+          "title_ru": "Трамп: новые удары по Ирану в ближайшее время не готовятся, но Тегеран «плохо себя ведёт»",
+          "title_zh": "特朗普称对伊朗的新打击并非迫在眉睫，但警告德黑兰“行为不端”",
+          "source": "Bloomberg (Irish Times)",
+          "date": "1 Jan",
+          "url": "https://www.irishtimes.com/world/us/2027/01/01/trump-say-nothing-imminent-on-iran-amid-worries-of-new-strikes/",
+          "level": "orange",
+          "why": "New US-Iran fighting would lift oil and hit stocks; his words ease but don't end that risk.",
+          "why_fr": "Une reprise des combats ferait monter le pétrole et chuter les actions ; le risque baisse sans disparaître.",
+          "why_es": "Un nuevo choque con Irán dispararía el crudo y hundiría la bolsa; el riesgo baja, pero no desaparece.",
+          "why_de": "Neue Kämpfe würden Öl verteuern und Aktien drücken; das Risiko sinkt, verschwindet aber nicht.",
+          "why_ru": "Новые бои с Ираном подняли бы нефть и обрушили акции; риск снизился, но не исчез.",
+          "why_zh": "美伊若再起冲突将推高油价、打压股市；此番表态降低但未消除这一风险。"
+        },
+        {
           "title": "Wall Street ends 2026 with a fourth straight fall as Iran strike talk lifts oil",
           "source": "Wall Street Journal",
           "date": "31 Dec",
@@ -117,17 +135,35 @@
           "why_ru": "Это ударит по автопроизводителям и поставщикам; Канада пообещала ответить.",
           "title_zh": "特朗普将加拿大汽车及零部件关税从25%上调至35%",
           "why_zh": "此举冲击汽车制造商和零部件供应商，加拿大已表示将作出回应。"
+        },
+        {
+          "title": "A 15% US tariff on refined copper imports takes effect today, rising to 30% in 2028",
+          "title_fr": "Un droit de douane américain de 15 % sur le cuivre raffiné entre en vigueur ce jour, 30 % en 2028",
+          "title_es": "Entra hoy en vigor un arancel de EE. UU. del 15 % al cobre refinado, que subirá al 30 % en 2028",
+          "title_de": "US-Zoll von 15 % auf raffiniertes Kupfer gilt ab heute, 2028 steigt er auf 30 %",
+          "title_ru": "С сегодняшнего дня действует пошлина США 15% на импорт рафинированной меди, в 2028 году — 30%",
+          "title_zh": "美国对进口精炼铜征收15%关税今日生效，2028年将升至30%",
+          "source": "Yahoo Finance",
+          "date": "31 Dec",
+          "url": "https://finance.yahoo.com/markets/commodities/article/copper-prices-jump-after-trump-imposes-new-tariff-163444170.html",
+          "level": "orange",
+          "why": "Dearer copper raises costs for makers of cars, wiring and data centres, while US miners gain.",
+          "why_fr": "Un cuivre plus cher alourdit les coûts de l'automobile, du câblage et des data centers ; les mineurs y gagnent.",
+          "why_es": "El cobre más caro encarece coches, cableado y centros de datos, mientras ganan las mineras de EE. UU.",
+          "why_de": "Teureres Kupfer belastet Auto-, Kabel- und Rechenzentrumsbauer, US-Minenkonzerne profitieren.",
+          "why_ru": "Дорогая медь повышает издержки автопрома, кабельщиков и дата-центров, а горняки США выигрывают.",
+          "why_zh": "铜价上涨推高汽车、电线和数据中心的成本，美国矿企则受益。"
         }
       ]
     },
     "eu": {
       "level": "orange",
-      "note": "Markets shut; oil near $90 on Iran risk, euro-zone inflation flash due Wednesday",
-      "note_fr": "Marchés fermés ; pétrole proche de 90 $ sur le risque iranien, inflation de la zone euro mercredi",
-      "note_es": "Mercados cerrados; crudo cerca de 90 $ por Irán, inflación de la eurozona el miércoles",
-      "note_de": "Börsen zu; Öl nahe 90 $ wegen Iran-Risiko, Eurozonen-Inflation am Mittwoch",
-      "note_ru": "Биржи закрыты; нефть около $90 из-за Ирана, инфляция еврозоны — в среду",
-      "note_zh": "休市；伊朗风险令油价逼近90美元，欧元区通胀初值周三公布",
+      "note": "Markets shut; Russian LNG ban starts, oil near $90; euro-zone inflation due Wednesday",
+      "note_fr": "Marchés fermés ; embargo sur le GNL russe en vigueur, pétrole près de 90 $ ; inflation mercredi",
+      "note_es": "Mercados cerrados; arranca el veto al GNL ruso, crudo cerca de 90 $; IPC de la eurozona el miércoles",
+      "note_de": "Börsen zu; Verbot für russisches LNG gilt, Öl nahe 90 $; Euro-Inflation am Mittwoch",
+      "note_ru": "Биржи закрыты; вступил запрет на российский СПГ, нефть около $90; инфляция еврозоны в среду",
+      "note_zh": "休市；欧盟禁止俄罗斯液化天然气生效，油价近90美元；欧元区通胀数据周三公布",
       "pulse": "STOXX 600 closed −0.05% (Thu) · Euro Stoxx 50 −0.17% · Brent $90.33 (+7.1%) · European markets closed today",
       "events": [
         {
@@ -207,6 +243,24 @@
           "why_ru": "Высокая инфляция в среду усилит ставки на новое повышение ставки ЕЦБ.",
           "title_zh": "欧洲央行12月加息至2.75%，周三公布的欧元区通胀数据成为焦点",
           "why_zh": "若周三通胀数据偏高，市场将加大对欧洲央行再次加息的押注。"
+        },
+        {
+          "title": "EU's full ban on Russian LNG imports starts today; Moscow says it will send cargoes elsewhere",
+          "title_fr": "L'embargo total de l'UE sur le GNL russe démarre ce jour ; Moscou réorientera ses cargaisons",
+          "title_es": "Arranca hoy el veto total de la UE al GNL ruso; Moscú desviará sus cargamentos a otros mercados",
+          "title_de": "Komplettes EU-Verbot für russisches LNG gilt ab heute; Moskau will Ladungen umleiten",
+          "title_ru": "Полный запрет ЕС на импорт российского СПГ вступил в силу; Москва перенаправит поставки",
+          "title_zh": "欧盟全面禁止进口俄罗斯液化天然气今日生效；莫斯科称将把货物转运他处",
+          "source": "Reuters (Euronext)",
+          "date": "28 Dec",
+          "url": "https://live.euronext.com/en/financial-news/russia-redirect-lng-supplies-away-europe-eu-ban-looms",
+          "level": "orange",
+          "why": "Losing Russian gas keeps Europe's energy prices high, a cost for industry and households.",
+          "why_fr": "La fin du gaz russe maintient l'énergie chère en Europe, un coût pour l'industrie et les ménages.",
+          "why_es": "Sin gas ruso, la energía sigue cara en Europa, un coste para la industria y los hogares.",
+          "why_de": "Ohne russisches Gas bleibt Energie in Europa teuer – eine Last für Industrie und Haushalte.",
+          "why_ru": "Без российского газа энергия в Европе остаётся дорогой, что бьёт по промышленности и домохозяйствам.",
+          "why_zh": "失去俄罗斯天然气令欧洲能源价格居高不下，加重企业和家庭负担。"
         },
         {
           "title": "STOXX 600 ends 2026 up 11.9%, its fourth straight yearly gain",
@@ -402,6 +456,17 @@
       "region": "am"
     },
     {
+      "time": "2027-01-05T15:00:00Z",
+      "title": "US job openings, JOLTS (Nov)",
+      "title_fr": "Offres d'emploi JOLTS aux États-Unis (nov.)",
+      "title_es": "Vacantes de empleo JOLTS de EE. UU. (nov.)",
+      "title_de": "US-Stellenangebote JOLTS (Nov.)",
+      "title_ru": "Вакансии в США, JOLTS (нояб.)",
+      "title_zh": "美国JOLTS职位空缺（11月）",
+      "level": "green",
+      "region": "am"
+    },
+    {
       "time": "2027-01-06T00:30:00Z",
       "title": "Australia inflation (Nov)",
       "title_fr": "Inflation en Australie (nov.)",
@@ -481,6 +546,6 @@
   ],
   "accuracy": {
     "days": 30,
-    "hits": 18
+    "hits": 17
   }
 }

@@ -936,16 +936,16 @@
       "edition": "morning",
       "level": "orange",
       "note": "China factory PMI stays below 50; thin year-end trade with Tokyo and Seoul closed",
-      "outcome": null,
-      "move": null,
-      "hit": null
+      "outcome": "scored",
+      "move": -0.05,
+      "hit": false
     },
     {
       "date": "2027-01-01",
       "region": "am",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Markets shut; Iran strike risk and 5.2% yields in focus before Friday's jobs data",
+      "note": "Markets shut; Trump says no Iran strike imminent, but oil and 5.2% yields weigh",
       "outcome": null,
       "move": null,
       "hit": null
@@ -953,9 +953,9 @@
     {
       "date": "2027-01-01",
       "region": "eu",
-      "edition": "morning",
+      "edition": "us-preopen",
       "level": "orange",
-      "note": "Markets shut; oil near $90 on Iran risk, euro-zone inflation flash due Wednesday",
+      "note": "Markets shut; Russian LNG ban starts, oil near $90; euro-zone inflation due Wednesday",
       "outcome": null,
       "move": null,
       "hit": null
